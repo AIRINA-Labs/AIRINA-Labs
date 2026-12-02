@@ -167,21 +167,14 @@ section.hero { padding: 6.5rem 0 4rem; }
 .person .links { margin-top: 0.7rem; font-family: var(--mono); font-size: 0.78rem; }
 .person .links a { margin-right: 1.2rem; }
 
-/* WORK */
-.work-item {
-  padding: 1.3rem 0; border-top: 1px solid var(--rule);
-  display: grid; grid-template-columns: 70px 1fr; gap: 1.5rem; align-items: baseline;
-}
-.work-item:first-child { border-top: none; padding-top: 0; }
-.work-year { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
-.work-body h3 { font-weight: 500; font-size: 1.02rem; margin-bottom: 0.3rem; }
-.work-body .venue { font-family: var(--mono); font-size: 0.76rem; color: var(--muted); }
-.work-body .venue a { color: var(--muted); border-bottom: 1px solid var(--rule-strong); }
-.work-body .venue a:hover { color: var(--accent); border-color: var(--accent); }
-
-.work-intro {
-  font-size: 0.95rem; color: var(--muted); max-width: 720px; margin-bottom: 1.6rem;
-}
+/* WORK — profile-links design, mirrored from accueil.html */
+.work-intro { font-size: 0.95rem; color: var(--muted); max-width: 720px; margin-bottom: 1.6rem; }
+.work-profiles { display: flex; flex-direction: column; }
+.work-profile { display: flex; justify-content: space-between; align-items: baseline; padding: 1.1rem 0; border-top: 1px solid var(--rule); text-decoration: none; color: inherit; border-bottom: none; transition: color .2s; }
+.work-profile:first-child { border-top: none; padding-top: 0.3rem; }
+.work-profile-label { font-family: var(--serif); font-weight: 500; color: var(--ink); transition: color .2s; }
+.work-profile-url { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+.work-profile:hover .work-profile-label { color: var(--accent); }
 
 .hiring {
   margin-top: 2rem;
@@ -1238,6 +1231,32 @@ section.paper-club {
   </div>
   <div class="hiring">
     <strong>Open positions</strong> Researchers · Trainees · Engineers — if you are a mathematician, statistician, or engineer interested in applied AI for African systems, <a href="mailto:contact@airina.africa">get in touch</a>.
+  </div>
+</section>
+
+<section id="work" class="wrap">
+  <div class="section-head">
+    <div class="eyebrow">Selected output</div>
+    <h2>Recent work.</h2>
+  </div>
+  <p class="work-intro">Selected publications and research output from AIRINA-affiliated researchers, primarily Y. U. Gaba. A curated list will land here. For now, the full dossier lives on these profiles:</p>
+  <div class="work-profiles">
+    <a class="work-profile" href="https://gabayae.github.io/">
+      <span class="work-profile-label">Academic site</span>
+      <span class="work-profile-url">gabayae.github.io</span>
+    </a>
+    <a class="work-profile" href="https://scholar.google.com/citations?user=UTszjV4AAAAJ&hl=en">
+      <span class="work-profile-label">Google Scholar</span>
+      <span class="work-profile-url">scholar.google.com</span>
+    </a>
+    <a class="work-profile" href="https://arxiv.org/a/gaba_y_1.html">
+      <span class="work-profile-label">arXiv</span>
+      <span class="work-profile-url">arxiv.org/a/gaba_y_1</span>
+    </a>
+    <a class="work-profile" href="https://orcid.org/0000-0001-8128-9704">
+      <span class="work-profile-label">ORCID</span>
+      <span class="work-profile-url">0000-0001-8128-9704</span>
+    </a>
   </div>
 </section>
 
