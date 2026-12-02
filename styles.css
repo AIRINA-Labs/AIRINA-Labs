@@ -1,0 +1,44 @@
+/* AIRINA Labs — shared design tokens.
+   Extracted from inline <style> blocks across the 38 HTML pages.
+   Edit here once to propagate a palette change to every page. */
+
+:root {
+  --bg: #F2EBD3; --bg-soft: #E9DFBE;
+  --ink: #1F2A18; --ink-soft: #2E3D25;
+  --muted: #6B6A47; --dim: #9D9C7A;
+  --rule: rgba(31,42,24,0.10); --rule-strong: rgba(31,42,24,0.22);
+  --accent: #C97A1F; --accent-soft: rgba(201,122,31,0.10);
+  --nav-bg: rgba(242,235,211,0.92);
+  --research: #2D6A4F; --research-soft: rgba(45,106,79,0.10);
+  --training: #C8A24A; --training-soft: rgba(200,162,74,0.10);
+  --products: #C97A1F; --products-soft: rgba(201,122,31,0.10);
+  --surface: #FFFFFF;
+  --surface-shadow: 0 1px 2px rgba(31,42,24,0.04), 0 8px 24px rgba(31,42,24,0.06);
+  --serif: 'IBM Plex Serif', Georgia, serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #14180D; --bg-soft: #1E2415;
+  --ink: #ECE3C5; --ink-soft: #CDC4A4;
+  --muted: #8E8A6E; --dim: #5F5C46;
+  --rule: rgba(236,227,197,0.10); --rule-strong: rgba(236,227,197,0.22);
+  --accent: #E5A94E; --accent-soft: rgba(229,169,78,0.12);
+  --nav-bg: rgba(20,24,13,0.92);
+  --research: #6FBF8E; --research-soft: rgba(111,191,142,0.12);
+  --training: #E8C778; --training-soft: rgba(232,199,120,0.12);
+  --products: #E5A94E; --products-soft: rgba(229,169,78,0.12);
+  --surface: #1E2415;
+  --surface-shadow: 0 1px 2px rgba(0,0,0,0.25), 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* Pillar scope — rebind --accent for a page or subtree.
+   Pages may use either .scope-* (on any element) or body.scope-* (on <body>). */
+.scope-research, body.scope-research { --accent: var(--research); --accent-soft: var(--research-soft); }
+.scope-training, body.scope-training { --accent: var(--training); --accent-soft: var(--training-soft); }
+.scope-products, body.scope-products { --accent: var(--products); --accent-soft: var(--products-soft); }
+
+/* Brand mark letter colors (AI = green, RIN = gold italic, A = amber) */
+.brand .b-ai  { color: var(--research); }
+.brand .b-rin { color: var(--training); font-style: italic; font-weight: 500; }
+.brand .b-a   { color: var(--products); }
