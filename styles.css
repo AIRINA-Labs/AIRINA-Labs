@@ -226,3 +226,227 @@ footer.site-footer a { color:var(--muted);border-bottom:none }
 .audience-nav a:hover, .audience-nav a.active { color:var(--accent) }
 .menu-bar { position:sticky;top:62px;z-index:49;background:var(--bg-soft);border-bottom:1px solid var(--rule) }
 .menu-bar-eyebrow { font-family:var(--mono);font-size:0.66rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--dim);margin-right:auto }
+
+/* ============================================================
+   Stage 3: FANCY LAYER
+   Site-wide polish — rounded corners, richer shadows, soft hover
+   motion, pill tags. Added without disturbing the editorial IBM
+   Plex typography or the core palette.
+   Loaded AFTER inline <style> would be — we use higher specificity
+   via :where() so these can still be overridden on a per-page basis.
+   ============================================================ */
+
+:root {
+  --radius-xs: 6px;
+  --radius-s:  10px;
+  --radius-m:  14px;
+  --radius-l:  20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --shadow-xs: 0 1px 2px rgba(31,42,24,0.05);
+  --shadow-s:  0 2px 4px rgba(31,42,24,0.05), 0 6px 18px rgba(31,42,24,0.06);
+  --shadow-m:  0 3px 6px rgba(31,42,24,0.06), 0 14px 32px rgba(31,42,24,0.09);
+  --shadow-l:  0 6px 14px rgba(31,42,24,0.08), 0 24px 56px rgba(31,42,24,0.14);
+  --shadow-glow: 0 0 0 4px rgba(201,122,31,0.08), 0 6px 16px rgba(201,122,31,0.14);
+  --easing-out: cubic-bezier(.2,.65,.2,1);
+  --easing-io:  cubic-bezier(.4,0,.2,1);
+  --transition-fast: 160ms var(--easing-out);
+  --transition-smooth: 240ms var(--easing-io);
+  --gradient-accent: linear-gradient(135deg, var(--accent) 0%, #D99340 50%, #E6B265 100%);
+  --gradient-warm:   linear-gradient(135deg, var(--bg) 0%, #EFE3C0 50%, var(--bg-soft) 100%);
+}
+
+[data-theme="dark"] {
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-s:  0 2px 4px rgba(0,0,0,0.25), 0 6px 18px rgba(0,0,0,0.35);
+  --shadow-m:  0 3px 6px rgba(0,0,0,0.3),  0 14px 32px rgba(0,0,0,0.45);
+  --shadow-l:  0 6px 14px rgba(0,0,0,0.35), 0 24px 56px rgba(0,0,0,0.55);
+  --shadow-glow: 0 0 0 4px rgba(229,169,78,0.12), 0 6px 16px rgba(229,169,78,0.22);
+  --gradient-warm: linear-gradient(135deg, var(--bg) 0%, #1A1F11 50%, var(--bg-soft) 100%);
+}
+
+/* --- cards: round all card-shaped elements ------------------- */
+:where(.path-card, .pillar, .person, .partner, .update, .value, .work-profile,
+       .paper-next, .contact-block, .bench-group, .now-row, .hiring, .announce,
+       .roadmap-row, .paper-list > li, .updates > li) {
+  border-radius: var(--radius-m);
+}
+
+/* .path-card gets a slightly fancier treatment with lifted shadow + colour band on hover */
+:where(body) .path-card {
+  border-radius: var(--radius-m) !important;
+  background: var(--surface);
+  box-shadow: var(--shadow-s);
+  transition: transform var(--transition-smooth),
+              box-shadow var(--transition-smooth),
+              border-color var(--transition-fast);
+  position: relative;
+  overflow: hidden;
+}
+:where(body) .path-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--gradient-accent);
+  opacity: 0;
+  transition: opacity var(--transition-smooth);
+  border-top-left-radius: var(--radius-m);
+  border-top-right-radius: var(--radius-m);
+}
+:where(body) .path-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-l);
+  border-color: transparent;
+}
+:where(body) .path-card:hover::before { opacity: 1; }
+
+/* --- tags / chips become pill-shaped ------------------------- */
+:where(body) .roadmap-status,
+:where(body) .now-tag,
+:where(body) .paper-club-stamp,
+:where(body) .hiring strong {
+  border-radius: var(--radius-pill) !important;
+  padding-inline: 0.9em;
+  padding-block: 0.25em;
+  font-weight: 500;
+}
+
+/* --- announcement banner: full-bleed sticky becomes softly rounded if contained ---*/
+:where(body) .announce {
+  border-radius: 0 !important;  /* keep flat if full-bleed */
+}
+/* when announce is inside a container, round it */
+:where(body) .wrap > .announce,
+:where(body) .wrap-narrow > .announce {
+  border-radius: var(--radius-s) !important;
+  padding-inline: 1.4rem;
+}
+
+/* --- hero decoration ----------------------------------------- */
+:where(body) .hero-wrap {
+  border-radius: var(--radius-l);
+  overflow: hidden;
+}
+
+/* --- generic button-like elements: pill shape ---------------- */
+:where(body) .theme-btn { border-radius: var(--radius-pill); }
+:where(body) .lang-link {
+  padding: 0.15em 0.55em;
+  border-radius: var(--radius-pill);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+:where(body) .lang-link.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* --- navigation: soft underline via gradient instead of hard border --- */
+:where(body) .nav-links a,
+:where(body) .audience-nav a {
+  position: relative;
+  padding-bottom: 3px;
+}
+:where(body) .nav-links a::after,
+:where(body) .audience-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 100%;
+  bottom: 0;
+  height: 2px;
+  background: var(--gradient-accent);
+  border-radius: var(--radius-pill);
+  transition: right var(--transition-smooth);
+}
+:where(body) .nav-links a:hover::after,
+:where(body) .audience-nav a:hover::after,
+:where(body) .audience-nav a.active::after {
+  right: 0;
+}
+
+/* --- images, iframes, embedded media get soft corners --------*/
+:where(body) section img,
+:where(body) section iframe,
+:where(body) figure img {
+  border-radius: var(--radius-s);
+}
+
+/* --- inputs + focus rings ------------------------------------ */
+:where(body) input, :where(body) textarea, :where(body) select, :where(body) button {
+  border-radius: var(--radius-xs);
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+:where(body) input:focus-visible, :where(body) textarea:focus-visible,
+:where(body) select:focus-visible, :where(body) button:focus-visible,
+:where(body) a:focus-visible, :where(body) .path-card:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-glow);
+}
+
+/* --- live pulse / dot indicators: small bloom ---------------- */
+:where(body) .now-pulse,
+:where(body) .paper-next-pulse {
+  position: relative;
+}
+:where(body) .now-pulse::after,
+:where(body) .paper-next-pulse::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  opacity: 0.2;
+  animation: airina-bloom 2s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes airina-bloom {
+  0%, 100% { transform: scale(0.85); opacity: 0.18; }
+  50%      { transform: scale(1.35); opacity: 0;    }
+}
+
+/* --- section surfaces: soft section-soft with gentle gradient --- */
+:where(body) .section-soft {
+  background: var(--gradient-warm) !important;
+}
+
+/* --- footer polish ------------------------------------------- */
+:where(body) footer.site-footer {
+  border-top-left-radius: var(--radius-l);
+  border-top-right-radius: var(--radius-l);
+  background: var(--bg-soft);
+  margin-top: 2rem;
+  padding: 2.4rem 2rem 1.8rem;
+}
+:where(body) footer.site-footer a {
+  transition: color var(--transition-fast);
+}
+
+/* --- scrollbar: slim + themed (Webkit only) ------------------ */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--bg);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* --- text selection ------------------------------------------ */
+::selection { background: var(--accent); color: var(--bg); }
+
+/* --- avatar + brand-mark: elevated, slight scale on brand hover --- */
+:where(body) .avatar {
+  box-shadow: var(--shadow-s);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+:where(body) .brand:hover .brand-mark {
+  transform: scale(1.08);
+}
+:where(body) .brand-mark { transition: color var(--transition-fast), transform var(--transition-smooth); }
+
+/* --- respect reduced motion ---------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :where(body) .path-card:hover { transform: none; }
+  :where(body) .now-pulse::after,
+  :where(body) .paper-next-pulse::after { animation: none; }
+}
