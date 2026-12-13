@@ -1,4 +1,94 @@
-# Session notes — site state, 2026-06-26
+# Session notes — site state, 2026-12-13
+
+Fresh snapshot. Supersedes the 2026-06-26 snapshot (preserved further down this file as the training-catalog / audience-page baseline, which is largely unchanged). Contributors since rebuild remain `ai-technipreneurs` only.
+
+## Today's work in one paragraph
+
+`index.html` and `accueil.html` were repacked from ~14 sprawling sections into a disciplined **15-section parity order**. The old Charter (five-refusals band) was removed from all four pages that carried it; the team grew from two cards to a bordered **10-slot grid** (2 real + 8 role placeholders) with a `<dialog>`-based fiche modal; a **Comité Scientifique** with 10 open chair seats landed above Équipe; a standalone **`team/yae-ulrich-gaba.html`** profile template was added; a **Passerellai-inspired palette blend** (coral / navy / ivory) joined the tokens as a cross-pillar accent without displacing the three-pillar scope system; a **stats slab, a closing build-band, and a launch teaser** were added as institutional-weight sections mirroring moves from Lámɛn Labs and the Meridian Lovable template. A separate **Stage 3 CSS polish layer** in `styles.css` wraps cards, tags, and nav links with rounded corners, richer shadows, pill tags, and a pulse-bloom animation, using `:where()` so individual pages can still override cleanly.
+
+## New section order (EN/FR parity)
+
+Both `index.html` and `accueil.html` now carry the same 15 content sections, in order:
+
+1. Hero
+2. **Launch teaser** — Cohort 1 · Q3 2026 soft-art panel (scope-training gold), retires after Q3
+3. Path router — four audience cards
+4. Pillars — four business lines (Research / Products / Training / Incubator)
+5. **Research themes** — six active math lines (axes-list, with slide-underline on hover)
+6. **Cas d'usage** — three sector cards (Finance Active · Agriculture Planned · Health Future); replaces the old Roadmap
+7. **Stats slab** — 4-cell "by the numbers" band (6 lines · 10 cohorts · 2025 founded · 10 Comité seats)
+8. **Pulse** — merge of the old Right-now + Updates into one dated feed (6 rows)
+9. **Publications head** — umbrella eyebrow
+10. **Featured paper** — `microPD` wordmark + stylised persistence-diagram SVG + process-meta stats (no fabricated numbers)
+11. Paper Club — unchanged
+12. **Comité Scientifique** — 10 open chair seats ("Chair · TBA")
+13. Équipe — 3-col bordered grid, 10 slots (2 real + 8 role placeholders)
+14. **Build band** — full-width deep-navy closing CTA to `mailto:contact@airina.africa`
+15. Contact
+
+## What was deleted sitewide
+
+- **Charter (five refusals)** — removed from `index.html`, `accueil.html`, `for-organizations.html`, `pour-organisations.html`. The `training.html` / `formations.html` catalog-specific Charter bands ("What this catalog is not") were kept — different content.
+- **Roadmap, Values, Work, Tech, Updates** sections — their content was either absorbed into new sections (Updates → Pulse, Roadmap → Cas d'usage phase badges) or retired entirely (Values, Work, Tech). The orphan CSS was swept in the same pass.
+- `#what-we-are` nav anchors — site-wide `sed` replaced them with `#pillars` across 37 HTML files so old "About" / "À propos" nav links still resolve.
+
+## Passerellai palette blend
+
+Three tokens imported from `passerellai.com`'s `styles.css?v=37`, declared in `:root` on both home pages (with `[data-theme="dark"]` overrides):
+
+- `--signal` = `#c85c3c` (Passerellai coral — cross-pillar signal)
+- `--signal-dark` = `#aa452b`
+- `--signal-soft` = `rgba(200,92,60,0.10)`
+- `--navy-deep` = `#091d34` (used on the build-band)
+- `--ivory` = `#f7f4ed` (featured-paper visual pane)
+
+Applied in three touches only — hero italic (`<em>shape</em>`), Build-band bg + CTA, Featured-paper visual pane. The existing three-pillar scope system (`--research` green, `--training` gold, `--products` amber) is untouched.
+
+## Team template
+
+`team/yae-ulrich-gaba.html` is the standalone profile template. MIT/IAS faculty layout — dark forest title bar with scope-research accent, sticky left sidebar (portrait monogram + affiliation + research-lines link + 5 external profile links), content column with six sections: About · Research interests · Teaching · Supervision · Service · Publications. The fiche modal on both home pages exposes a `Full profile →` CTA that opens this page. Teaching lists four cohorts verified against `training.html` (/01 TDA, /03 Topological Foundations, /06 Math & Modeling, /09 Asymmetric Research School); Supervision + Service marked `To be added`; Publications points to Scholar / arXiv / ORCID — no fabricated papers.
+
+## Dot grid + typography
+
+Body texture added on both home pages: `radial-gradient(circle, var(--dot) 1px, transparent 1.3px)` at 16px step, where `--dot` is `color-mix(in srgb, var(--ink) 9%, transparent)` in light mode and 14% in dark. Painted bands (`.paper-club`, `.section-soft`, `.announce`, nav) cover the grid; it shows only through transparent sections. Typography unchanged (IBM Plex Serif + IBM Plex Mono, self-hosted).
+
+## Stage 3 CSS polish layer
+
+`styles.css` gains ~224 lines appended after the Stage 2 primitives. Scoped with `:where()` so individual pages can still override. Introduces:
+
+- Design tokens (`--radius-xs/s/m/l/xl/pill`, `--shadow-xs/s/m/l`, `--shadow-glow`, easing/transition variables, `--gradient-accent`, `--gradient-warm`)
+- Rounded corners on every card-shaped element
+- `.path-card` lifted shadow + top gradient band on hover
+- Tags and chips become pill-shaped (`.roadmap-status`, `.now-tag`, `.paper-club-stamp`, `.hiring strong`)
+- Nav links get a gradient soft-underline on hover
+- Live pulse / dot indicators bloom on an infinite scale animation
+- Section surfaces use `--gradient-warm` on `.section-soft`
+- Footer rounded top + `--bg-soft`
+- Webkit scrollbar themed (`--rule-strong` → `--accent` on hover)
+- `::selection` uses `--accent` bg + `--bg` text
+- Avatar + brand-mark elevation and hover-scale
+- `prefers-reduced-motion` respected throughout
+
+## Today's commits (2026-12-13)
+
+- `b69fc5f` — Site repack: new IA for index + accueil, remove Charter
+- `f960b65` — Add standalone team page template: Yae Ulrich Gaba
+- `f04a296` — Add launch teaser, stats slab, and closing build-band
+- `148f27a` — Stage 3 CSS: site-wide polish layer
+
+All four commits authored `ai-technipreneurs <ai.technipreneurs@gmail.com>`, no AI-assistant co-author trailer (enforced by `hooks/commit-msg`). Pushed via SSH identity `github-airina-labs` to `AIRINA-Labs/AIRINA-Labs@main`.
+
+## Known residuals
+
+- `accueil.html`'s pre-repack body prose (hero `<p class="lead">`, pillar descriptions) is still the June 2026 copy — not rewritten today. Content accuracy unchanged, just old wording.
+- Per-page `styles.css` consumers were not audited. Some pages may reference deleted classes (`.roadmap-row`, `.values`, `.work-profile`, `.bench-group`, `.updates`, `.update-body`); if any of their HTML survives on sibling pages, those pages will visually degrade until repacked too.
+- `.hiring` CSS block still exists in both home pages' inline `<style>` but is now orphaned (the HTML was replaced by `.build-band`); harmless but worth a future sweep.
+- The `--navy-deep` token now has three consumers (build-band + Charter, which is removed) — in practice only build-band. Not worth deleting.
+- `training.html` / `formations.html` still carry their `.charter-band` ("What this catalog is not") — kept deliberately, different content from the removed five-refusals.
+
+---
+
+# Session notes — site state, 2026-06-26 (preserved)
 
 Fresh snapshot. Supersedes earlier (2026-06-06 and 2026-06-24) snapshots — those are preserved in git history. The repository was destroyed and recreated on 2026-06-25 to flush a stale collaborator entry; the local commit graph and content were re-pushed intact from the backup bundle `AIRINA-Labs-backup-2026-06-25.bundle` (kept in the parent directory). Contributors list since rebuild: `ai-technipreneurs` only.
 
