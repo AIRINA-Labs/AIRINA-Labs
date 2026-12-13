@@ -55,18 +55,6 @@ section.hero { padding:6.5rem 0 4rem; }
 .pillar h3 { margin-bottom:0.5rem; }
 .pillar p { font-size:0.92rem; line-height:1.6; color:var(--muted); }
 
-/* ROADMAP */
-.roadmap-row { display:grid; grid-template-columns:110px 110px 1fr 110px; gap:1.5rem; padding:1.4rem 0; border-bottom:1px solid var(--rule); align-items:center; }
-.roadmap-row:last-child { border-bottom:none; }
-.roadmap-phase { font-family:var(--mono); font-size:0.82rem; color:var(--ink); font-weight:500; }
-.roadmap-timeline { font-family:var(--mono); font-size:0.78rem; color:var(--muted); }
-.roadmap-domain { color:var(--ink-soft); font-size:0.95rem; }
-.roadmap-domain strong { color:var(--ink); font-weight:500; }
-.roadmap-status { justify-self:end; font-family:var(--mono); font-size:0.7rem; padding:0.2rem 0.65rem; border-radius:2px; letter-spacing:0.05em; }
-.roadmap-status.active { color:var(--accent); border:1px solid var(--accent); }
-.roadmap-status.planned { color:var(--muted); border:1px solid var(--rule-strong); }
-.roadmap-status.future { color:var(--dim); border:1px solid var(--rule); }
-
 /* PEOPLE */
 .people { display:grid; grid-template-columns:repeat(2, 1fr); gap:2rem 3rem; }
 .person { padding-top:1.4rem; border-top:1px solid var(--rule); }
@@ -82,52 +70,6 @@ section.hero { padding:6.5rem 0 4rem; }
 .hiring a { color:var(--ink); border-bottom:1px solid var(--rule-strong); }
 .hiring a:hover { color:var(--accent); border-color:var(--accent); }
 .placeholder-note { margin-top:1.5rem; padding:0.6rem 0.9rem; border-left:2px solid var(--accent); background:var(--accent-soft); font-family:var(--mono); font-size:0.74rem; color:var(--ink-soft); line-height:1.55; }
-
-/* WORK */
-.work-intro { font-size:0.95rem; color:var(--muted); max-width:720px; margin-bottom:1.6rem; }
-.work-profiles { display:flex; flex-direction:column; }
-.work-profile { display:flex; justify-content:space-between; align-items:baseline; padding:1.1rem 0; border-top:1px solid var(--rule); text-decoration:none; color:inherit; border-bottom:none; transition:color .2s; }
-.work-profile:first-child { border-top:none; padding-top:0.3rem; }
-.work-profile-label { font-family:var(--serif); font-weight:500; color:var(--ink); transition:color .2s; }
-.work-profile-url { font-family:var(--mono); font-size:0.78rem; color:var(--muted); }
-.work-profile:hover .work-profile-label { color:var(--accent); }
-
-/* TECH */
-/* BENCH — l'établi */
-.bench { max-width: 940px; }
-.bench-group {
-  display: grid; grid-template-columns: 220px 1fr;
-  gap: 2.4rem; align-items: start;
-  padding: 1.6rem 0; border-top: 1px solid var(--rule);
-}
-.bench-group:first-child { border-top: 1px solid var(--rule-strong); }
-.bench-group:last-child { border-bottom: 1px solid var(--rule-strong); }
-.bench-group-label {
-  font-family: var(--serif); font-style: italic;
-  font-weight: 500; font-size: 1.1rem;
-  color: var(--accent); line-height: 1.3;
-}
-.bench-tools {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 0.55rem 2rem;
-}
-.bench-tool {
-  font-family: var(--mono); font-size: 0.82rem;
-  color: var(--muted); line-height: 1.5;
-}
-.bench-tool b { color: var(--ink); font-weight: 500; margin-right: 0.25em; }
-@media (max-width: 860px) {
-  .bench-group { grid-template-columns: 1fr; gap: 0.9rem; }
-  .bench-tools { grid-template-columns: 1fr; }
-}
-
-/* REPOS */
-.repos { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.5rem 3rem; }
-.repo { padding-top:1.3rem; border-top:1px solid var(--rule); text-decoration:none; color:inherit; border-bottom:none; display:block; }
-.repo h3 { font-family:var(--mono); font-size:0.92rem; color:var(--ink); font-weight:500; transition:color .2s; }
-.repo h3::before { content:'/ '; color:var(--accent); }
-.repo p { font-size:0.9rem; margin-top:0.4rem; color:var(--muted); }
-.repo:hover h3 { color:var(--accent); }
 
 /* CONTACT */
 .contact-block h3 { font-family:var(--mono); font-size:0.72rem; font-weight:400; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:0.7rem; }
@@ -154,34 +96,14 @@ footer.site-footer a:hover { color:var(--accent); }
 .hero-card p { font-size:0.92rem; line-height:1.55; color:var(--muted); }
 .hero-card-more { font-family:var(--mono); font-size:0.75rem; color:var(--accent); margin-top:0.6rem; letter-spacing:0.04em; }
 
-/* VALUES */
-.values { display:grid; grid-template-columns:repeat(4, 1fr); gap:2rem 2.5rem; }
-.value h3 { font-family:var(--mono); font-size:0.82rem; color:var(--accent); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:0.6rem; font-weight:500; }
-.value p { font-size:0.92rem; line-height:1.55; }
-
-/* UPDATES */
-.updates { display:flex; flex-direction:column; }
-.update { padding:1.1rem 0; border-top:1px solid var(--rule); display:grid; grid-template-columns:110px 1fr; gap:1.4rem; align-items:baseline; }
-.update:first-child { border-top:none; padding-top:0; }
-.update-date { font-family:var(--mono); font-size:0.76rem; color:var(--muted); letter-spacing:0.04em; }
-.update-body h3 { font-family:var(--serif); font-weight:500; font-size:1rem; color:var(--ink); margin-bottom:0.2rem; }
-.update-body h3 em { font-style:italic; color:var(--accent); }
-.update-body p { font-size:0.9rem; color:var(--muted); }
-.update-body a { color:inherit; border-bottom:1px solid var(--rule-strong); }
-.update-body a:hover { color:var(--accent); border-color:var(--accent); }
-
 @media (max-width:860px) {
-  .pillars, .people, .repos { grid-template-columns:1fr; gap:1.5rem; }
+  .pillars, .people { grid-template-columns:1fr; gap:1.5rem; }
   .contact { grid-template-columns:repeat(2, 1fr); }
-  .roadmap-row { grid-template-columns:1fr; gap:0.4rem; padding:1.2rem 0; }
-  .roadmap-status { justify-self:start; }
   .nav-links { display:none; }
   .hero-meta { gap:0.8rem 1.5rem; }
   section { padding:3.5rem 0; }
   section.hero { padding:4.5rem 0 3rem; }
   .hero-cards { grid-template-columns:1fr; }
-  .values { grid-template-columns:1fr 1fr; gap:1.5rem; }
-  .update { grid-template-columns:1fr; gap:0.3rem; }
   .announce { padding:0.6rem 1rem; font-size:0.74rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition:none !important; animation:none !important; } html { scroll-behavior:auto; } }
@@ -221,80 +143,6 @@ footer.site-footer a:hover { color:var(--accent); }
 @media (max-width: 720px) {
   .path-grid { grid-template-columns: 1fr; }
   .now-row { grid-template-columns: 1fr; gap: 0.3rem; }
-}
-
-/* REFUSALS — five things we will not do (dark manifesto band) */
-section.refusals {
-  background: var(--ink); color: var(--bg);
-  padding: 7rem 0; position: relative; overflow: hidden;
-  border-top: none; border-bottom: none;
-}
-.refusals-watermark {
-  position: absolute; top: 50%; right: -80px; transform: translateY(-50%);
-  width: 540px; height: 540px;
-  color: var(--accent); opacity: 0.20;
-  pointer-events: none;
-}
-.refusals .wrap-narrow { position: relative; max-width: 1040px; z-index: 1; }
-.refusals-eyebrow {
-  font-family: var(--mono); font-size: 0.74rem;
-  letter-spacing: 0.22em; text-transform: uppercase;
-  color: var(--accent); margin-bottom: 1.6rem;
-  display: inline-flex; align-items: center; gap: 1rem;
-}
-.refusals-eyebrow::before {
-  content: ''; width: 2.4rem; height: 1px;
-  background: var(--accent); display: block;
-}
-.refusals-heading {
-  font-family: var(--serif); font-weight: 500;
-  font-size: clamp(2rem, 4.2vw, 3.2rem);
-  line-height: 1.08; letter-spacing: -0.018em;
-  color: var(--bg); max-width: 760px; margin-bottom: 4rem;
-}
-.refusals-heading em {
-  font-style: italic; color: var(--accent); font-weight: 500;
-}
-.refusals-grid {
-  list-style: none; padding: 0; margin: 0;
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 2.2rem 2.6rem;
-}
-.refusals-grid li {
-  grid-column: span 2;
-  display: grid; grid-template-columns: auto 1fr;
-  column-gap: 1.4rem; align-items: baseline;
-  padding-top: 1.5rem;
-  border-top: 1px solid rgba(236,227,197,0.22);
-}
-.refusals-grid li:nth-child(4) { grid-column: 2 / span 2; }
-.refusals-grid li:nth-child(5) { grid-column: 4 / span 2; }
-.refusals-num {
-  font-family: var(--mono); font-weight: 400;
-  font-size: 1.9rem; line-height: 1;
-  color: transparent;
-  -webkit-text-stroke: 1px var(--accent);
-  letter-spacing: 0.04em;
-}
-.refusals-text {
-  font-family: var(--serif); font-weight: 400;
-  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
-  line-height: 1.32; letter-spacing: -0.005em;
-  color: var(--bg);
-}
-.refusals-text .neg {
-  font-style: italic; color: var(--accent);
-  font-weight: 500; margin-right: 0.12em;
-}
-@media (max-width: 860px) {
-  section.refusals { padding: 4.5rem 0; }
-  .refusals-watermark { display: none; }
-  .refusals-heading { margin-bottom: 2.6rem; }
-  .refusals-grid { grid-template-columns: 1fr; gap: 1.4rem; }
-  .refusals-grid li,
-  .refusals-grid li:nth-child(4),
-  .refusals-grid li:nth-child(5) { grid-column: 1; }
 }
 
 /* PAPER CLUB — visible, bold, scoped to research */
@@ -361,6 +209,222 @@ section.paper-club { padding: 6.5rem 0; background: var(--research-soft); border
   .audience-nav { gap: 0.9rem; }
   .audience-nav a { font-size: 0.7rem; }
 }
+
+/* ============================================================
+   PASSERELLAI BLEND + DOT-GRID (mirrored from index.html)
+   ============================================================ */
+:root {
+  --signal: #c85c3c; --signal-dark: #aa452b; --signal-soft: rgba(200,92,60,0.10);
+  --navy-deep: #091d34; --ivory: #f7f4ed;
+  --dot: color-mix(in srgb, var(--ink) 9%, transparent); --dot-step: 16px;
+}
+[data-theme="dark"] {
+  --signal: #e37a5c; --signal-dark: #c26442; --signal-soft: rgba(227,122,92,0.15);
+  --navy-deep: #060f1e; --ivory: #1E2415;
+  --dot: color-mix(in srgb, var(--ink) 14%, transparent);
+}
+body {
+  background:
+    radial-gradient(circle, var(--dot) 1px, transparent 1.3px) calc(var(--dot-step) / 2) calc(var(--dot-step) / 2) / var(--dot-step) var(--dot-step),
+    var(--bg);
+}
+section.hero h1 em { color: var(--signal); }
+
+#featured-paper .paper-feature-visual { background: var(--ivory); color: var(--signal); }
+#featured-paper .paper-feature-wordmark span { color: var(--signal); }
+#featured-paper .paper-feature-visual svg { color: var(--signal); }
+#featured-paper .paper-feature-stats strong { color: var(--signal); }
+#featured-paper .paper-feature-links a:first-child { background: var(--signal); border-color: var(--signal); }
+#featured-paper .paper-feature-links a:first-child:hover { background: var(--signal-dark); border-color: var(--signal-dark); }
+#featured-paper .paper-feature-links a:hover,
+#featured-paper .paper-feature-note a:hover { border-color: var(--signal); color: var(--signal); }
+#featured-paper .section-head .eyebrow { color: var(--signal); }
+[data-theme="dark"] #featured-paper .paper-feature-visual { background: color-mix(in srgb, var(--signal) 10%, var(--surface)); }
+[data-theme="dark"] #featured-paper .paper-feature-visual .paper-feature-meta,
+[data-theme="dark"] #featured-paper .paper-feature-visual small { color: var(--ink-soft); }
+
+/* ============================================================
+   AXES — list of research themes (Lámɛn-inspired)
+   ============================================================ */
+.axes-list { list-style: none; margin: 2.2rem 0 1.4rem; padding: 0; border-top: 1px solid var(--rule-strong); }
+.axis {
+  position: relative; display: grid;
+  grid-template-columns: 10rem minmax(0, 1.05fr) minmax(0, 1.35fr);
+  gap: .5rem 2.4rem; align-items: baseline;
+  padding: 1.6rem 0; border-bottom: 1px solid var(--rule);
+}
+.axis::before { content: ''; position: absolute; left: 0; bottom: -1px; height: 1px; width: 0; background: var(--accent); transition: width .5s ease; }
+.axis:hover::before { width: 100%; }
+.axis-tag { font-family: var(--mono); font-size: 0.78rem; color: var(--accent); letter-spacing: 0.04em; font-weight: 500; }
+.axis h3 { font-size: clamp(1.1rem, 2vw, 1.4rem); font-weight: 500; line-height: 1.22; letter-spacing: -0.008em; }
+.axis p { font-size: .94rem; color: var(--muted); line-height: 1.55; margin: 0; }
+.axis p em { color: var(--ink); font-style: italic; }
+.axes-footnote { font-family: var(--mono); font-size: .78rem; color: var(--muted); margin-top: 1.3rem; }
+.axes-footnote a { color: var(--accent); border-bottom: 1px solid var(--rule-strong); }
+.axes-footnote a:hover { border-color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .axis::before { transition: none; } }
+@media (max-width: 860px) { .axis { grid-template-columns: 1fr; gap: .35rem; padding: 1.3rem 0; } }
+
+/* ============================================================
+   CAS D'USAGE — 3 sector cards
+   ============================================================ */
+.cas-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.cas-card {
+  display: flex; flex-direction: column;
+  padding: 1.6rem 1.5rem 1.7rem;
+  background: var(--surface); border: 1px solid var(--rule); border-top: 3px solid var(--accent);
+  box-shadow: var(--surface-shadow); min-width: 0; gap: 0.6rem;
+}
+.cas-card-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: .4rem; gap: .5rem; }
+.cas-status { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.22rem 0.55rem; border-radius: 2px; font-weight: 500; white-space: nowrap; }
+.cas-status-active  { background: var(--accent); color: var(--surface); }
+.cas-status-planned { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent); }
+.cas-status-future  { background: transparent; color: var(--muted); border: 1px solid var(--rule-strong); }
+.cas-years { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; }
+.cas-card h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.4rem, 2.6vw, 1.8rem); color: var(--ink); line-height: 1.15; letter-spacing: -0.012em; }
+.cas-lede { font-size: 0.96rem; color: var(--ink-soft); line-height: 1.55; margin-bottom: 0.3rem; }
+.cas-points { list-style: none; padding: 0; margin: 0.4rem 0 0.9rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.cas-points li { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); padding-left: 1rem; position: relative; line-height: 1.4; }
+.cas-points li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 0.5rem; height: 1px; background: var(--accent); }
+.cas-more { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; color: var(--accent); margin-top: auto; padding-top: 0.6rem; border-bottom: none; }
+.cas-more:hover { color: var(--ink); border-bottom: 1px solid var(--accent); }
+@media (max-width: 960px) { .cas-grid { grid-template-columns: 1fr; } }
+
+/* ============================================================
+   FEATURED PAPER
+   ============================================================ */
+.paper-feature { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr); margin-top: 2rem; background: var(--surface); border: 1px solid var(--rule); box-shadow: var(--surface-shadow); }
+.paper-feature-visual { background: var(--research-soft); padding: clamp(1.4rem, 3vw, 2.4rem); display: flex; flex-direction: column; justify-content: center; gap: 1rem; min-width: 0; color: var(--research); }
+.paper-feature-meta { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+.paper-feature-wordmark { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1; letter-spacing: -0.04em; color: var(--ink); }
+.paper-feature-wordmark span { color: var(--research); font-style: italic; font-weight: 500; }
+.paper-feature-visual svg { width: 100%; height: auto; display: block; color: var(--research); }
+.paper-feature-visual small { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.04em; }
+.paper-feature-content { padding: clamp(1.4rem, 3vw, 2.4rem); display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.paper-feature-content h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.4rem, 2.6vw, 1.85rem); line-height: 1.2; letter-spacing: -0.012em; color: var(--ink); }
+.paper-feature-authors { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); letter-spacing: 0.02em; }
+.paper-feature-abstract { font-size: 0.98rem; color: var(--ink-soft); line-height: 1.55; }
+.paper-feature-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--rule); padding: 1rem 0; gap: .7rem; }
+.paper-feature-stats strong { display: block; font-size: 1.6rem; font-weight: 500; line-height: 1.1; color: var(--research); font-family: var(--serif); letter-spacing: -0.01em; }
+.paper-feature-stats span { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+.paper-feature-links { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: .2rem; }
+.paper-feature-links a { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.04em; padding: 0.65rem 0.95rem; border: 1px solid var(--rule-strong); border-bottom: 1px solid var(--rule-strong); color: var(--ink); transition: border-color .15s, color .15s, background .15s; }
+.paper-feature-links a:first-child { background: var(--research); color: var(--surface); border-color: var(--research); }
+.paper-feature-links a:first-child:hover { background: var(--ink); border-color: var(--ink); }
+.paper-feature-links a:hover { border-color: var(--research); color: var(--research); }
+.paper-feature-note { font-family: var(--mono); font-size: 0.76rem; color: var(--muted); }
+.paper-feature-note a { color: var(--ink); border-bottom: 1px solid var(--rule-strong); padding: 0; border-left: none; border-right: none; border-top: none; }
+.paper-feature-note a:hover { color: var(--research); border-color: var(--research); }
+@media (max-width: 720px) { .paper-feature { grid-template-columns: 1fr; } .paper-feature-wordmark { font-size: clamp(2.2rem, 10vw, 3rem); } }
+
+.section-sub { max-width: 620px; margin-top: 0.7rem; font-size: 0.98rem; color: var(--ink-soft); line-height: 1.5; }
+
+/* ============================================================
+   PEOPLE GRID — 3-col bordered cells
+   ============================================================ */
+.people {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+  border-top: 1px solid var(--rule-strong);
+  border-left: 1px solid var(--rule);
+  margin: 2rem 0 1.4rem;
+}
+.people .person {
+  display: flex; flex-direction: column;
+  padding: 1.4rem 1.4rem 1.6rem !important;
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  border-top: none !important;
+  background: var(--surface);
+  min-width: 0; gap: .3rem;
+}
+.person-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .7rem; gap: .8rem; }
+.people .avatar { margin-bottom: 0; width: 46px; height: 46px; font-size: 0.9rem; }
+.person-pillar { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.6rem; border-radius: 2px; font-weight: 500; white-space: nowrap; }
+.person-pillar.research   { background: var(--research-soft); color: var(--research); }
+.person-pillar.training   { background: var(--training-soft); color: var(--training); }
+.person-pillar.products   { background: var(--products-soft); color: var(--products); }
+.person-pillar.direction  { background: var(--signal-soft);   color: var(--signal); }
+.person-pillar.ops        { background: var(--rule);          color: var(--muted); }
+.people .person h3 { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; color: var(--ink); line-height: 1.22; letter-spacing: -0.005em; margin-bottom: 0.2rem; }
+.people .person .role { font-family: var(--mono); font-size: 0.74rem; color: var(--accent); margin-bottom: 0.5rem; letter-spacing: 0.02em; }
+.people .person p { font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+.people .person .person-actions { margin-top: auto; padding-top: 0.9rem; display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; }
+.people .person .links a { margin-right: 0.9rem; }
+
+.person-placeholder { background: var(--bg-soft) !important; }
+.person-placeholder h3 { color: var(--ink-soft) !important; }
+.person-placeholder .role { color: var(--muted) !important; }
+.person-placeholder .avatar-placeholder {
+  background: transparent; border: 1px dashed var(--rule-strong);
+  color: var(--dim); font-style: normal; font-family: var(--mono); font-size: 1.1rem; box-shadow: none;
+}
+.person-tba { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--rule-strong); padding: 0.25rem 0.55rem; border-radius: 2px; white-space: nowrap; }
+
+[data-theme="dark"] .person-placeholder { background: transparent !important; box-shadow: inset 0 0 0 1px var(--rule); }
+[data-theme="dark"] .person-placeholder h3 { color: var(--ink) !important; }
+[data-theme="dark"] .person-placeholder .role { color: var(--ink-soft) !important; }
+[data-theme="dark"] .person-placeholder p { color: var(--muted); }
+
+/* Comité Scientifique override */
+.people.comite .person-head .avatar-placeholder {
+  font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.04em;
+  color: var(--accent); border-style: solid; border-color: var(--rule-strong);
+}
+.people.comite .person-placeholder { background: transparent !important; }
+.people.comite .person-placeholder h3 { color: var(--ink) !important; }
+.people.comite .person-placeholder .role { color: var(--accent) !important; }
+
+@media (max-width: 960px) { .people { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 560px) { .people { grid-template-columns: 1fr !important; } }
+
+/* ============================================================
+   FICHE MODAL
+   ============================================================ */
+.person-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: .7rem; }
+.fiche-btn {
+  font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.04em;
+  padding: 0.4rem 0.9rem;
+  background: transparent; color: var(--ink);
+  border: 1px solid var(--rule-strong); border-radius: 2px;
+  cursor: pointer;
+  transition: border-color .15s, color .15s, background .15s;
+}
+.fiche-btn:hover { border-color: var(--accent); color: var(--accent); }
+.fiche-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+dialog.fiche {
+  max-width: min(640px, 92vw); width: 100%; margin: auto; padding: 0;
+  border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink-soft);
+  box-shadow: 0 20px 60px rgba(31,42,24,0.3); border-radius: 3px;
+}
+dialog.fiche::backdrop { background: rgba(31,42,24,0.55); backdrop-filter: blur(3px); }
+.fiche-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem 1.5rem; border-bottom: 1px solid var(--rule); }
+.fiche-eyebrow { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
+.fiche-close { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; background: transparent; border: 1px solid var(--rule-strong); color: var(--ink); padding: 0.35rem 0.9rem; cursor: pointer; border-radius: 2px; }
+.fiche-close:hover { border-color: var(--accent); color: var(--accent); }
+.fiche-body { padding: 1.5rem 1.5rem 1.8rem; }
+.fiche-body h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -0.012em; color: var(--ink); line-height: 1.15; margin-bottom: .3rem; }
+.fiche-role { font-family: var(--mono); font-size: 0.78rem; color: var(--accent); margin-bottom: .2rem; letter-spacing: 0.04em; }
+.fiche-affiliation { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); letter-spacing: 0.02em; margin-bottom: 1.1rem; }
+.fiche-bio { font-size: 0.98rem; line-height: 1.6; color: var(--ink-soft); margin-bottom: 1.2rem; }
+.fiche-bio + .fiche-bio { margin-top: -.6rem; }
+.fiche-focus-head { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: .3rem; }
+.fiche-focus { font-size: 0.95rem; color: var(--ink-soft); margin-bottom: 1.3rem; }
+.fiche-focus em { color: var(--ink); font-style: italic; }
+.fiche-links { display: flex; flex-wrap: wrap; gap: .6rem; }
+.fiche-links a { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.04em; padding: 0.55rem 0.9rem; border: 1px solid var(--rule-strong); color: var(--ink); border-radius: 2px; }
+.fiche-links a:hover { border-color: var(--accent); color: var(--accent); }
+.fiche-full {
+  display: inline-block; margin-top: 1.4rem;
+  font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.06em;
+  text-transform: uppercase; font-weight: 500;
+  color: var(--surface); background: var(--accent);
+  padding: 0.7rem 1.1rem; border-radius: 2px; border-bottom: none;
+  transition: background .15s, transform .1s;
+}
+.fiche-full:hover { background: var(--ink); border-bottom: none; transform: translateY(-1px); }
 </style>
 </head>
 <body>
@@ -375,8 +439,8 @@ section.paper-club { padding: 6.5rem 0; background: var(--research-soft); border
     <span><span class="b-ai">AI</span><span class="b-rin">RIN</span><span class="b-a">A</span> Labs</span>
   </a>
   <ul class="nav-links">
-    <li><a href="#what-we-are">À propos</a></li>
     <li><a href="#pillars">Piliers</a></li>
+    <li><a href="#research-themes">Recherche</a></li>
     <li><a href="formations.html">Formations</a></li>
     <li><a href="https://airina-labs.github.io/courses/">Cours</a></li>
     <li><a href="#people">Équipe</a></li>
@@ -440,47 +504,6 @@ section.paper-club { padding: 6.5rem 0; background: var(--research-soft); border
       <p>Une institution qui veut financer une cohorte, sponsoriser un thème de recherche, ou construire avec nous.</p>
       <span class="path-more">Nous contacter →</span>
     </a>
-  </div>
-</section>
-
-<section class="refusals" id="what-we-are">
-  <svg class="refusals-watermark" viewBox="0 0 400 400" aria-hidden="true">
-    <polygon points="60,80 160,40 130,140" fill="currentColor" opacity="0.12"/>
-    <polygon points="200,60 280,120 220,200" fill="currentColor" opacity="0.10"/>
-    <polygon points="160,240 260,260 200,340" fill="currentColor" opacity="0.08"/>
-    <line x1="60" y1="80" x2="160" y2="40" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="60" y1="80" x2="130" y2="140" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="160" y1="40" x2="130" y2="140" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="160" y1="40" x2="200" y2="60" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="130" y1="140" x2="200" y2="60" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="200" y1="60" x2="280" y2="120" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="200" y1="60" x2="220" y2="200" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="280" y1="120" x2="220" y2="200" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="220" y1="200" x2="260" y2="260" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="220" y1="200" x2="160" y2="240" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="160" y1="240" x2="260" y2="260" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="160" y1="240" x2="200" y2="340" stroke="currentColor" stroke-width="0.8"/>
-    <line x1="260" y1="260" x2="200" y2="340" stroke="currentColor" stroke-width="0.8"/>
-    <circle cx="60" cy="80" r="3" fill="currentColor"/>
-    <circle cx="160" cy="40" r="3" fill="currentColor"/>
-    <circle cx="130" cy="140" r="3" fill="currentColor"/>
-    <circle cx="200" cy="60" r="3" fill="currentColor"/>
-    <circle cx="280" cy="120" r="3" fill="currentColor"/>
-    <circle cx="220" cy="200" r="3" fill="currentColor"/>
-    <circle cx="160" cy="240" r="3" fill="currentColor"/>
-    <circle cx="260" cy="260" r="3" fill="currentColor"/>
-    <circle cx="200" cy="340" r="3" fill="currentColor"/>
-  </svg>
-  <div class="wrap-narrow">
-    <div class="refusals-eyebrow">Charte</div>
-    <h2 class="refusals-heading">Cinq choses que nous <em>ne ferons pas</em>.</h2>
-    <ul class="refusals-grid">
-      <li><span class="refusals-num">01</span><span class="refusals-text"><span class="neg">Aucun</span> programme ne dépasse deux semaines.</span></li>
-      <li><span class="refusals-num">02</span><span class="refusals-text"><span class="neg">Aucun</span> diplôme sans soutenance.</span></li>
-      <li><span class="refusals-num">03</span><span class="refusals-text"><span class="neg">Aucun</span> travail ne reste dans un tiroir.</span></li>
-      <li><span class="refusals-num">04</span><span class="refusals-text"><span class="neg">Aucun</span> stagiaire ne paie.</span></li>
-      <li><span class="refusals-num">05</span><span class="refusals-text"><span class="neg">Aucun</span> trimestre n'est l'horizon.</span></li>
-    </ul>
   </div>
 </section>
 
@@ -565,41 +588,204 @@ section.paper-club { padding: 6.5rem 0; background: var(--research-soft); border
   </div>
 </section>
 
-<section class="wrap now-strip" id="now">
+<section id="research-themes" class="wrap scope-research">
+  <div class="section-head">
+    <div class="eyebrow">Recherche · six lignes actives</div>
+    <h2>Sur l'&eacute;tabli math&eacute;matique.</h2>
+  </div>
+  <ul class="axes-list">
+    <li class="axis">
+      <span class="axis-tag">01 · Topologie</span>
+      <h3>Analyse topologique des donn&eacute;es</h3>
+      <p>Homologie persistante, stabilit&eacute; des diagrammes, vectorisation pour le ML aval. Appliqu&eacute;e aux s&eacute;ries financi&egrave;res et aux graphes construits sur les logs de <em>mobile money</em>.</p>
+    </li>
+    <li class="axis">
+      <span class="axis-tag">02 · Interpr&eacute;tabilit&eacute;</span>
+      <h3>IA symbolique et interpr&eacute;table</h3>
+      <p>Mod&egrave;les qui r&eacute;pondent &agrave; la question que les r&eacute;gulateurs posent vraiment &mdash; <em>pourquoi cette d&eacute;cision, pour cette personne</em> &mdash; test&eacute;s sur les donn&eacute;es cr&eacute;dit &agrave; labels rares de la zone BCEAO.</p>
+    </li>
+    <li class="axis">
+      <span class="axis-tag">03 · Fondements</span>
+      <h3>Fondements topologiques de l'IA &amp; du RL</h3>
+      <p>Quelle structure topologique portent les repr&eacute;sentations profondes, quand la topologie pr&eacute;dit la g&eacute;n&eacute;ralisation, et si les invariants topologiques stabilisent l'optimisation de politique sur des paysages de r&eacute;compense irr&eacute;guliers.</p>
+    </li>
+    <li class="axis">
+      <span class="axis-tag">04 · Robustesse</span>
+      <h3>ATD pour l'apprentissage robuste</h3>
+      <p>La robustesse adversariale et la d&eacute;tection OOD ont une saveur topologique. L'homologie persistante attrape-t-elle ce que les m&eacute;thodes &agrave; base de normes ratent, sans la taxe habituelle en pr&eacute;cision ?</p>
+    </li>
+    <li class="axis">
+      <span class="axis-tag">05 · Asym&eacute;trique</span>
+      <h3>Topologie asym&eacute;trique &amp; complexit&eacute;</h3>
+      <p>Espaces quasi-m&eacute;triques et bipolaires, th&eacute;orie du point fixe en cadres asym&eacute;triques. La ligne math&eacute;matique la plus profonde de l'institut &mdash; o&ugrave; la dissimilarit&eacute; est bien directionnelle.</p>
+    </li>
+    <li class="axis">
+      <span class="axis-tag">06 · Quantique</span>
+      <h3>IA quantique-topologique pour la finance</h3>
+      <p>O&ugrave; les features topologiques et les noyaux quantiques, ensemble, apportent un gain mesurable sur de solides baselines classiques &mdash; d&eacute;tection de r&eacute;gimes, volatilit&eacute;, construction de portefeuille. R&eacute;ponse honn&ecirc;te : parfois.</p>
+    </li>
+  </ul>
+  <p class="axes-footnote"><a href="pilier-recherche.html">Ouvrir le pilier recherche complet &rarr;</a></p>
+</section>
+
+<section id="cas-dusage" class="wrap">
+  <div class="section-head">
+    <div class="eyebrow">O&ugrave; nous travaillons &middot; horizon 10 ans</div>
+    <h2>Cas d&rsquo;usage.</h2>
+    <p class="section-sub">Trois secteurs sur l'arc long de l'institut. Nous entrons dans chacun lorsque le pr&eacute;c&eacute;dent est stable &mdash; et lorsque de vraies institutions africaines l'ont demand&eacute;.</p>
+  </div>
+  <div class="cas-grid">
+    <article class="cas-card scope-products">
+      <div class="cas-card-head">
+        <span class="cas-status cas-status-active">Active &middot; Phase 1</span>
+        <span class="cas-years">Ann&eacute;es 1&ndash;3</span>
+      </div>
+      <h3>Finance</h3>
+      <p class="cas-lede">Scoring cr&eacute;dit, d&eacute;tection d'anomalies et gestion du risque mod&egrave;le pour les banques et IMF de la zone BCEAO. Interpr&eacute;tables par conception, construits sur la r&eacute;alit&eacute; des labels rares.</p>
+      <ul class="cas-points">
+        <li>Graphes de transactions <em>mobile money</em></li>
+        <li>D&eacute;tection de cascades de d&eacute;faut par homologie persistante</li>
+        <li>Outils de fraude &amp; d'anomalie pour les op&eacute;rations IMF</li>
+      </ul>
+      <a class="cas-more" href="pilier-produits.html">Comment nous construisons &rarr;</a>
+    </article>
+    <article class="cas-card scope-research">
+      <div class="cas-card-head">
+        <span class="cas-status cas-status-planned">Planifi&eacute;e &middot; Phase 2</span>
+        <span class="cas-years">Ann&eacute;es 3&ndash;5</span>
+      </div>
+      <h3>Agriculture</h3>
+      <p class="cas-lede">Extension naturelle de la communaut&eacute; inclusion financi&egrave;re. Risque des petits producteurs, mod&egrave;les de rendement par t&eacute;l&eacute;d&eacute;tection, micro-assurance index&eacute;e sur la m&eacute;t&eacute;o.</p>
+      <ul class="cas-points">
+        <li>Signaux de stress hydrique &agrave; partir d'images Sentinel</li>
+        <li>Features topologiques sur s&eacute;ries climatiques</li>
+        <li>Conception d'assurance-index pour les coop&eacute;ratives</li>
+      </ul>
+      <a class="cas-more" href="pilier-recherche.html">Ce que nous &eacute;tudierons &rarr;</a>
+    </article>
+    <article class="cas-card">
+      <div class="cas-card-head">
+        <span class="cas-status cas-status-future">Future &middot; Phase 3</span>
+        <span class="cas-years">Ann&eacute;es 5+</span>
+      </div>
+      <h3>Sant&eacute;</h3>
+      <p class="cas-lede">Complexit&eacute; la plus &eacute;lev&eacute;e, enjeux les plus &eacute;lev&eacute;s. Entr&eacute;e uniquement &agrave; pleine maturit&eacute; institutionnelle &mdash; avec un chair du Comit&eacute; et un partenaire clinique en place.</p>
+      <ul class="cas-points">
+        <li>ML clinique en contextes sous-&eacute;quip&eacute;s</li>
+        <li>Robustesse sous d&eacute;rive de distribution</li>
+        <li>Mod&egrave;les interpr&eacute;tables pour d&eacute;ploiement r&eacute;gul&eacute;</li>
+      </ul>
+      <a class="cas-more" href="pilier-recherche.html">Pourquoi la sant&eacute; plus tard &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<section class="wrap now-strip" id="pulse">
   <div class="now-head">
-    <div class="now-eyebrow">En ce moment</div>
+    <div class="now-eyebrow">Pulse</div>
     <span class="now-pulse">État vivant de l'institut</span>
   </div>
   <div class="now-grid">
     <div class="now-row">
-      <span class="now-tag scope-research">En rédaction</span>
+      <span class="now-tag scope-research">Déc 2026 · Rédaction</span>
       <div>
         <h4>Diagrammes de persistance des réseaux de défaut microcrédit</h4>
         <p>Article méthodologique visant une soumission T3 2026. Code accompagnant sur GitHub à l'acceptation.</p>
       </div>
     </div>
     <div class="now-row">
-      <span class="now-tag scope-training">En enseignement</span>
+      <span class="now-tag scope-training">Déc 2026 · Enseignement</span>
       <div>
-        <h4>ATD pour data scientists — finalisation du syllabus de la Cohorte 1</h4>
+        <h4>ATD pour data scientists &mdash; finalisation du syllabus de la Cohorte 1</h4>
         <p>Trois jours en présentiel à Cotonou, ~12 participants. Pratique avec GUDHI, Ripser, giotto-tda.</p>
       </div>
     </div>
     <div class="now-row">
-      <span class="now-tag scope-products">En déploiement</span>
+      <span class="now-tag scope-products">Déc 2026 · Déploiement</span>
       <div>
-        <h4>Pilote de scoring crédit · zone BCEAO</h4>
+        <h4>Pilote de scoring crédit &middot; zone BCEAO</h4>
         <p>Partenaire sous NDA. Méthodes publiées sur GitHub à la fin de l'engagement.</p>
       </div>
     </div>
+    <div class="now-row">
+      <span class="now-tag scope-training">T3 2026 · Ouverture</span>
+      <div>
+        <h4>La Cohorte 1 d'<em>ATD pour data scientists</em> ouvre les inscriptions</h4>
+        <p>Trois jours, en présentiel à Cotonou. <a href="formation-01-atd.html">Programme complet</a>.</p>
+      </div>
+    </div>
+    <div class="now-row">
+      <span class="now-tag scope-training">Mai 2026 · Lancement</span>
+      <div>
+        <h4>Catalogue de formations en ligne &mdash; bilingue FR / EN</h4>
+        <p>Six programmes sur trois niveaux, avec deux cohortes phares ouvrant en T3 et T4 2026. <a href="formations.html">Voir le catalogue</a> &middot; <a href="training.html">English version</a>.</p>
+      </div>
+    </div>
+    <div class="now-row">
+      <span class="now-tag">2025 · Fondation</span>
+      <div>
+        <h4>AIRINA Labs fondé à Cotonou</h4>
+        <p>Phase 1 sur trois : IA appliquée à l'inclusion financière en Afrique de l'Ouest et du Centre. <a href="pilier-recherche.html">Nos axes de recherche</a>.</p>
+      </div>
+    </div>
   </div>
+</section>
+
+<section id="publications-head" class="wrap">
+  <div class="section-head">
+    <div class="eyebrow">Publications &middot; ce que nous produisons</div>
+    <h2>Ce que nous publions, et ce que nous lisons.</h2>
+    <p class="section-sub">Deux blocs : le prochain article en route vers soumission, et le Paper Club &mdash; le groupe de lecture bimensuel qui nous garde honn&ecirc;tes sur ce que fait le champ.</p>
+  </div>
+</section>
+
+<section id="featured-paper" class="wrap scope-research">
+  <div class="section-head">
+    <div class="eyebrow">Publications &middot; 1 / 2 &middot; Sous presse</div>
+    <h2>Le prochain article.</h2>
+  </div>
+  <article class="paper-feature">
+    <div class="paper-feature-visual">
+      <span class="paper-feature-meta">AIRINA Recherche &middot; 01</span>
+      <div class="paper-feature-wordmark">micro<span>PD</span></div>
+      <svg viewBox="0 0 320 130" role="img" aria-label="Diagramme de persistance conceptuel — illustration, pas des donn&eacute;es exp&eacute;rimentales.">
+        <line x1="22" y1="112" x2="310" y2="112" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+        <line x1="22" y1="112" x2="22" y2="10" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+        <line x1="22" y1="112" x2="310" y2="10" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+        <circle cx="62" cy="100" r="3" fill="currentColor" opacity="0.65"/>
+        <circle cx="90" cy="82" r="3" fill="currentColor" opacity="0.65"/>
+        <circle cx="120" cy="70" r="3" fill="currentColor" opacity="0.7"/>
+        <circle cx="145" cy="55" r="4" fill="currentColor"/>
+        <circle cx="180" cy="42" r="5" fill="currentColor"/>
+        <circle cx="212" cy="60" r="3" fill="currentColor" opacity="0.7"/>
+        <circle cx="242" cy="78" r="3" fill="currentColor" opacity="0.65"/>
+        <circle cx="275" cy="92" r="3" fill="currentColor" opacity="0.65"/>
+      </svg>
+      <small>Illustration conceptuelle &middot; pas des donn&eacute;es exp&eacute;rimentales</small>
+    </div>
+    <div class="paper-feature-content">
+      <p class="paper-feature-meta">Pr&eacute;-soumission &middot; cible T3 2026</p>
+      <h3>Diagrammes de persistance des r&eacute;seaux de d&eacute;faut microcr&eacute;dit</h3>
+      <p class="paper-feature-authors">AIRINA Labs &middot; ligne de recherche topologie</p>
+      <p class="paper-feature-abstract">Article m&eacute;thodologique sur l'usage de l'homologie persistante pour lire des graphes construits sur les donn&eacute;es de transaction des portefeuilles de microfinance &mdash; et sur la question de savoir si le signal topologique porte une information que les baselines par normes et par statistiques de graphe ratent. Soumission cibl&eacute;e T3 2026. Code accompagnant publi&eacute; &agrave; l'acceptation.</p>
+      <div class="paper-feature-stats">
+        <div><strong>T3 '26</strong><span>Cible soumission</span></div>
+        <div><strong>Ouvert</strong><span>Code &agrave; l'acceptation</span></div>
+        <div><strong>BCEAO</strong><span>Zone d'application</span></div>
+      </div>
+      <div class="paper-feature-links">
+        <a href="pilier-recherche.html">Pilier recherche &rarr;</a>
+        <span class="paper-feature-note">Le code arrivera sur <a href="https://github.com/AIRINA-Labs">github.com/AIRINA-Labs</a> &agrave; l'acceptation.</span>
+      </div>
+    </div>
+  </article>
 </section>
 
 <section class="wrap paper-club scope-research" id="paper-club">
   <div class="paper-club-head">
     <div class="paper-club-stamp">N&deg; 01<small>Vol. I · 2026</small></div>
     <div>
-      <div class="paper-club-eyebrow">Paper Club · Bimensuel · Ouvert</div>
+      <div class="paper-club-eyebrow">Publications &middot; 2 / 2 &middot; Paper Club &middot; Bimensuel &middot; Ouvert</div>
       <h1 class="paper-club-title">Nous lisons ce que <em>nous voulons écrire</em>.</h1>
       <p class="paper-club-lede">Un groupe de lecture en analyse topologique des données, IA interprétable, et mathématiques appliquées aux systèmes africains. Un article, deux discutants, une heure d'argumentation soignée. Lisez-le si vous pouvez ; venez quand même si vous ne l'avez pas lu &mdash; tout le monde est bienvenu, y compris les nouveaux venus. Hybride : en présentiel à Cotonou ou par Zoom.</p>
     </div>
@@ -712,195 +898,191 @@ section.paper-club { padding: 6.5rem 0; background: var(--research-soft); border
   </div>
 </section>
 
-<section class="wrap" id="updates">
+<section id="comite" class="wrap">
   <div class="section-head">
-    <div class="eyebrow">Récents</div>
-    <h2>Actualités.</h2>
+    <div class="eyebrow">Gouvernance</div>
+    <h2>Comit&eacute; Scientifique.</h2>
+    <p class="section-sub">Dix si&egrave;ges au comit&eacute; scientifique consultatif externe de l'institut &mdash; chercheurs seniors qui orientent sans op&eacute;rer. Tous ouverts ; annonc&eacute;s &agrave; confirmation.</p>
   </div>
-  <div class="updates">
-    <div class="update">
-      <span class="update-date">Mai 2026</span>
-      <div class="update-body">
-        <h3>Catalogue de formations en ligne — bilingue FR / EN</h3>
-        <p>Six programmes sur trois niveaux, avec deux cohortes phares ouvrant en T3 et T4 2026. <a href="formations.html">Voir le catalogue</a> · <a href="training.html">English version</a>.</p>
-      </div>
-    </div>
-    <div class="update">
-      <span class="update-date">T3 2026</span>
-      <div class="update-body">
-        <h3>La cohorte 1 d'<em>ATD pour data scientists</em> ouvre les inscriptions</h3>
-        <p>Trois jours, en présentiel à Cotonou, ~12 participants. Pratique avec GUDHI, Ripser, giotto-tda. <a href="formation-01-atd.html">Programme complet</a>.</p>
-      </div>
-    </div>
-    <div class="update">
-      <span class="update-date">2025</span>
-      <div class="update-body">
-        <h3>AIRINA Labs fondé à Cotonou</h3>
-        <p>Phase 1 sur trois : IA appliquée à l'inclusion financière en Afrique de l'Ouest et du Centre. <a href="pilier-recherche.html">Nos axes de recherche</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="roadmap" class="wrap">
-  <div class="section-head">
-    <div class="eyebrow">Où nous allons</div>
-    <h2>Trois phases, une décennie.</h2>
-  </div>
-  <div class="roadmap">
-    <div class="roadmap-row">
-      <span class="roadmap-phase">Phase 1</span>
-      <span class="roadmap-timeline">Années 1–3</span>
-      <span class="roadmap-domain"><strong>Inclusion financière.</strong> Recherche en profondeur, produits appliqués, premières cohortes de formation.</span>
-      <span class="roadmap-status active">Active</span>
-    </div>
-    <div class="roadmap-row">
-      <span class="roadmap-phase">Phase 2</span>
-      <span class="roadmap-timeline">Années 3–5</span>
-      <span class="roadmap-domain"><strong>Agriculture.</strong> Extension naturelle, communautés qui se chevauchent, financement continental important.</span>
-      <span class="roadmap-status planned">Planifiée</span>
-    </div>
-    <div class="roadmap-row">
-      <span class="roadmap-phase">Phase 3</span>
-      <span class="roadmap-timeline">Années 5+</span>
-      <span class="roadmap-domain"><strong>Santé.</strong> Complexité la plus élevée, impact le plus élevé, entrée à pleine maturité institutionnelle.</span>
-      <span class="roadmap-status future">Future</span>
-    </div>
-  </div>
-</section>
-
-<section class="wrap" id="values">
-  <div class="section-head">
-    <div class="eyebrow">Nos valeurs</div>
-    <h2>Quatre mots qui doivent dire quelque chose.</h2>
-  </div>
-  <div class="values">
-    <div class="value">
-      <h3>Rigueur</h3>
-      <p>Nous tenons notre recherche et nos produits aux standards les plus élevés que nous savons appliquer. Nous publions, nous validons, et nous sommes honnêtes sur ce que nous savons et ce que nous ignorons.</p>
-    </div>
-    <div class="value">
-      <h3>Pertinence</h3>
-      <p>Chaque question de recherche et chaque produit s'enracine dans les réalités des communautés, institutions et marchés africains. Les références génériques ne comptent pas.</p>
-    </div>
-    <div class="value">
-      <h3>Inclusion</h3>
-      <p>Nous existons pour celles et ceux qui sont exclus — financièrement, économiquement, professionnellement. Un travail qui n'atteint pas celles et ceux qui en ont le plus besoin n'est pas le travail que nous voulons faire.</p>
-    </div>
-    <div class="value">
-      <h3>Continuité</h3>
-      <p>Nous bâtissons une institution, pas un projet. Chaque décision se prend avec la décennie à venir en tête.</p>
-    </div>
+  <div class="people comite">
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">01</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>Math&eacute;matiques pures</h3>
+      <div class="role">Topologie &middot; th&eacute;orie du point fixe</div>
+      <p>Fixe la barre math&eacute;matique sur la ligne topologie asym&eacute;trique et la production en s&eacute;rie Springer.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">02</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>ML appliqu&eacute; &amp; apprentissage profond</h3>
+      <div class="role">Repr&eacute;sentation &middot; vari&eacute;t&eacute;s &middot; RL</div>
+      <p>Revoit la ligne fondements topologiques de l'IA et la tient face &agrave; la fronti&egrave;re ML moderne.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">03</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>Statistiques</h3>
+      <div class="role">Bay&eacute;sien &middot; inf&eacute;rence causale</div>
+      <p>Garde la m&eacute;thodologie sur les travaux empiriques, les &eacute;valuations &agrave; petite taille d'&eacute;chantillon, et la validit&eacute; des annonces.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">04</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>&Eacute;conomie financi&egrave;re</h3>
+      <div class="role">Risque cr&eacute;dit &middot; s&eacute;ries non stationnaires</div>
+      <p>Ancre la ligne recherche quantitative dans la m&eacute;canique r&eacute;elle des syst&egrave;mes financiers africains.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">05</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>Interpr&eacute;tabilit&eacute; &amp; s&ucirc;ret&eacute; IA</h3>
+      <div class="role">Alignement &middot; d&eacute;ploiement r&eacute;gul&eacute;</div>
+      <p>Tient les produits interpr&eacute;tables-par-conception honn&ecirc;tes sur ce qu'ils peuvent et ne peuvent pas supporter.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">06</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>IA en sant&eacute;</h3>
+      <div class="role">ML clinique &middot; &eacute;valuation</div>
+      <p>Cadre les travaux Phase 3 &mdash; ce qui m&eacute;rite d'&ecirc;tre d&eacute;ploy&eacute;, ce qui m&eacute;rite d'&ecirc;tre arr&ecirc;t&eacute;.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">07</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>Data science agricole</h3>
+      <div class="role">T&eacute;l&eacute;d&eacute;tection &middot; syst&egrave;mes paysans</div>
+      <p>Ancre la ligne Phase 2 agricole contre les r&eacute;alit&eacute;s des petits producteurs africains, pas des fermes de benchmark.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">08</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>R&eacute;gulation financi&egrave;re africaine</h3>
+      <div class="role">BCEAO &middot; OHADA &middot; pratique prudentielle</div>
+      <p>Garde produits et partenariats dans l'enveloppe r&eacute;glementaire qui gouverne la finance ouest-africaine.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">09</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>Science ouverte &amp; &eacute;thique de la recherche</h3>
+      <div class="role">R&eacute;plication &middot; intendance des donn&eacute;es</div>
+      <p>Audite l'institut sur sa pratique &mdash; publier avant d'annoncer, ouvrir le code, d&eacute;cliner ce qui ne peut &ecirc;tre enseign&eacute;.</p>
+    </article>
+    <article class="person person-placeholder">
+      <div class="person-head"><div class="avatar avatar-placeholder" aria-hidden="true">10</div><span class="person-tba">Chair &middot; &Agrave; confirmer</span></div>
+      <h3>Pratique industrielle</h3>
+      <div class="role">Banque &middot; leadership microfinance</div>
+      <p>Repr&eacute;sente les institutions qui paient les factures de l'institut &mdash; et envoient les probl&egrave;mes sur lesquels nous travaillons vraiment.</p>
+    </article>
   </div>
 </section>
 
 <section id="people" class="wrap">
   <div class="section-head">
     <div class="eyebrow">Qui nous sommes</div>
-    <h2>Équipe.</h2>
+    <h2>&Eacute;quipe.</h2>
   </div>
   <div class="people">
-    <div class="person">
-      <div class="avatar" aria-hidden="true">YG</div>
-      <h3>Yaé Ulrich Gaba</h3>
-      <div class="role">Fondateur · Directeur</div>
-      <p>Mathématicien à l'intersection de la topologie, de la géométrie et de l'IA appliquée. Intérêts de recherche : analyse topologique des données, homologie persistante, théorie du point fixe, apprentissage automatique pour les systèmes africains.</p>
-      <div class="links"><a href="https://gabayae.github.io">gabayae.github.io</a><a href="https://github.com/gabayae">github</a></div>
-    </div>
-    <div class="person">
-      <div class="avatar" aria-hidden="true">DL</div>
+    <article class="person">
+      <div class="person-head">
+        <div class="avatar" aria-hidden="true">YG</div>
+        <span class="person-pillar direction">Direction</span>
+      </div>
+      <h3>Ya&eacute; Ulrich Gaba</h3>
+      <div class="role">Fondateur &middot; Directeur</div>
+      <p>Math&eacute;maticien &agrave; l'intersection de la topologie, de la g&eacute;om&eacute;trie et de l'IA appliqu&eacute;e. Dirige les six lignes de recherche et le programme de formation.</p>
+      <div class="person-actions">
+        <div class="links"><a href="https://gabayae.github.io">site</a><a href="https://github.com/gabayae">github</a></div>
+        <button type="button" class="fiche-btn" data-member="yae-ulrich-gaba" aria-haspopup="dialog">Fiche &rarr;</button>
+      </div>
+    </article>
+
+    <article class="person">
+      <div class="person-head">
+        <div class="avatar" aria-hidden="true">DL</div>
+        <span class="person-pillar research">Recherche</span>
+      </div>
       <h3>Domini Jocema Leko Moutouo</h3>
       <div class="role">Collaborateur recherche</div>
-      <p>Mathématicien et collaborateur de recherche régulier avec Y. U. Gaba en topologie et analyse appliquée.</p>
-    </div>
+      <p>Math&eacute;maticien, collaborateur r&eacute;gulier avec Y. U. Gaba en topologie et analyse appliqu&eacute;e.</p>
+      <div class="person-actions">
+        <button type="button" class="fiche-btn" data-member="domini-leko" aria-haspopup="dialog">Fiche &rarr;</button>
+      </div>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Chercheur senior</h3>
+      <div class="role">Topologie &amp; g&eacute;om&eacute;trie</div>
+      <p>Si&egrave;ge recherche couvrant l'homologie persistante, la th&eacute;orie de la stabilit&eacute;, et la vectorisation pour le ML aval.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Chercheur</h3>
+      <div class="role">ML interpr&eacute;table</div>
+      <p>Mod&egrave;les interpr&eacute;tables-par-conception et extraction de r&egrave;gles, test&eacute;s sur les donn&eacute;es cr&eacute;dit de la zone BCEAO.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Postdoctorant</h3>
+      <div class="role">Topologie asym&eacute;trique</div>
+      <p>Espaces quasi-m&eacute;triques et bipolaires, th&eacute;orie du point fixe en cadres asym&eacute;triques &mdash; la ligne math la plus profonde de l'institut.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Chercheur quantitatif</h3>
+      <div class="role">Applications finance</div>
+      <p>Features topologiques et noyaux quantiques sur la d&eacute;tection de r&eacute;gimes, la volatilit&eacute;, et la construction de portefeuille.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Ing&eacute;nieur recherche</h3>
+      <div class="role">Produits</div>
+      <p>Porte la recherche du notebook aux services d&eacute;ployables de scoring cr&eacute;dit et de d&eacute;tection d'anomalies pour les institutions zone BCEAO.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Teaching Fellow</h3>
+      <div class="role">Cohortes de formation</div>
+      <p>Co-pilote les cohortes courtes, not&eacute;es, aux c&ocirc;t&eacute;s de la ligne de recherche sur laquelle le programme s'adosse.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Programme Manager</h3>
+      <div class="role">Op&eacute;rations</div>
+      <p>Maintient la coh&eacute;rence du pipeline de recherche, du calendrier de publication, et des cadences de cohorte &agrave; travers les phases.</p>
+    </article>
+
+    <article class="person person-placeholder">
+      <div class="person-head">
+        <div class="avatar avatar-placeholder" aria-hidden="true">&mdash;</div>
+        <span class="person-tba">&Agrave; confirmer</span>
+      </div>
+      <h3>Responsable partenariats</h3>
+      <div class="role">Afrique de l'Ouest</div>
+      <p>Porte les relations banques et IMF qui financent le laboratoire et envoient les probl&egrave;mes sur lesquels nous travaillons.</p>
+    </article>
   </div>
   <div class="hiring">
-    <strong>Postes ouverts</strong> Chercheurs · Stagiaires · Ingénieurs — si vous êtes mathématicien, statisticien ou ingénieur intéressé par l'IA appliquée aux systèmes africains, <a href="mailto:contact@airina.africa">prenez contact</a>.
-  </div>
-</section>
-
-<section id="work" class="wrap">
-  <div class="section-head">
-    <div class="eyebrow">Productions sélectionnées</div>
-    <h2>Travaux récents.</h2>
-  </div>
-  <p class="work-intro">Publications et productions de recherche sélectionnées des chercheurs affiliés à AIRINA, principalement Y. U. Gaba. Une liste curatée arrivera ici. Pour l'instant, le dossier complet vit sur ces profils :</p>
-  <div class="work-profiles">
-    <a class="work-profile" href="https://gabayae.github.io/">
-      <span class="work-profile-label">Site académique</span>
-      <span class="work-profile-url">gabayae.github.io</span>
-    </a>
-    <a class="work-profile" href="https://scholar.google.com/citations?user=UTszjV4AAAAJ&hl=en">
-      <span class="work-profile-label">Google Scholar</span>
-      <span class="work-profile-url">scholar.google.com</span>
-    </a>
-    <a class="work-profile" href="https://arxiv.org/a/gaba_y_1.html">
-      <span class="work-profile-label">arXiv</span>
-      <span class="work-profile-url">arxiv.org/a/gaba_y_1</span>
-    </a>
-    <a class="work-profile" href="https://orcid.org/0000-0001-8128-9704">
-      <span class="work-profile-label">ORCID</span>
-      <span class="work-profile-url">0000-0001-8128-9704</span>
-    </a>
-  </div>
-</section>
-
-<section id="tech" class="wrap">
-  <div class="section-head">
-    <div class="eyebrow">Stack</div>
-    <h2>L'établi.</h2>
-  </div>
-  <div class="bench">
-    <div class="bench-group">
-      <div class="bench-group-label">Pour l'ATD</div>
-      <div class="bench-tools">
-        <div class="bench-tool"><b>GUDHI</b> · pipeline de persistance complet</div>
-        <div class="bench-tool"><b>Ripser</b> · Vietoris&ndash;Rips rapide</div>
-        <div class="bench-tool"><b>giotto-tda</b> · ATD &times; scikit-learn</div>
-        <div class="bench-tool"><b>persim</b> · diagrammes &amp; images</div>
-        <div class="bench-tool"><b>KeplerMapper</b> · graphes Mapper</div>
-      </div>
-    </div>
-    <div class="bench-group">
-      <div class="bench-group-label">Pour l'IA interprétable</div>
-      <div class="bench-tools">
-        <div class="bench-tool"><b>InterpretML</b> · glassbox + blackbox</div>
-        <div class="bench-tool"><b>SHAP / LIME</b> · attribution post-hoc</div>
-        <div class="bench-tool"><b>EBM</b> · boosting explicable</div>
-        <div class="bench-tool"><b>DiCE</b> · contrefactuels</div>
-        <div class="bench-tool"><b>Aequitas</b> · audit d'équité</div>
-      </div>
-    </div>
-    <div class="bench-group">
-      <div class="bench-group-label">Pour la modélisation</div>
-      <div class="bench-tools">
-        <div class="bench-tool"><b>PyTorch</b> · entraînement neural</div>
-        <div class="bench-tool"><b>scikit-learn</b> · ML classique</div>
-        <div class="bench-tool"><b>XGBoost</b> · gradient boosting</div>
-        <div class="bench-tool"><b>Hugging&nbsp;Face</b> · modèles pré-entraînés</div>
-        <div class="bench-tool"><b>Qiskit / PennyLane</b> · circuits quantiques</div>
-      </div>
-    </div>
-    <div class="bench-group">
-      <div class="bench-group-label">Données &amp; déploiement</div>
-      <div class="bench-tools">
-        <div class="bench-tool"><b>pandas / Polars</b> · dataframes</div>
-        <div class="bench-tool"><b>PostgreSQL</b> · base principale</div>
-        <div class="bench-tool"><b>Jupyter</b> · exploration</div>
-        <div class="bench-tool"><b>FastAPI</b> · couche service</div>
-        <div class="bench-tool"><b>Docker</b> · conteneurisation</div>
-        <div class="bench-tool"><b>DVC</b> · versioning des données</div>
-      </div>
-    </div>
-    <div class="bench-group">
-      <div class="bench-group-label">Langages</div>
-      <div class="bench-tools">
-        <div class="bench-tool"><b>Python</b> · primaire</div>
-        <div class="bench-tool"><b>R</b> · statistiques</div>
-        <div class="bench-tool"><b>Julia</b> · calcul scientifique</div>
-        <div class="bench-tool"><b>SQL</b> · couche requête</div>
-      </div>
-    </div>
+    <strong>Postes ouverts</strong> Chercheurs &middot; Stagiaires &middot; Ing&eacute;nieurs &mdash; si vous &ecirc;tes math&eacute;maticien, statisticien ou ing&eacute;nieur int&eacute;ress&eacute; par l'IA appliqu&eacute;e aux syst&egrave;mes africains, <a href="mailto:contact@airina.africa">prenez contact</a>.
   </div>
 </section>
 
@@ -938,8 +1120,95 @@ section.paper-club { padding: 6.5rem 0; background: var(--research-soft); border
   <span><a href="https://github.com/AIRINA-Labs/AIRINA-Labs">Éditer ce site →</a></span>
 </footer>
 
+<dialog class="fiche" id="fiche-dialog" aria-labelledby="fiche-name">
+  <div class="fiche-header">
+    <span class="fiche-eyebrow">AIRINA &middot; Fiche</span>
+    <form method="dialog"><button type="submit" class="fiche-close" aria-label="Fermer">Fermer</button></form>
+  </div>
+  <div class="fiche-body" id="fiche-body"></div>
+</dialog>
+
 <script>
-(function () { var s = localStorage.getItem('airina-theme'); if (s === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); var b = document.getElementById('theme-toggle'); if (!b) return; b.addEventListener('click', function () { var c = document.documentElement.getAttribute('data-theme'); var n = c === 'dark' ? 'light' : 'dark'; document.documentElement.setAttribute('data-theme', n); localStorage.setItem('airina-theme', n); }); })();
+(function () {
+  var saved = localStorage.getItem('airina-theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  var btn = document.getElementById('theme-toggle');
+  if (btn) btn.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('airina-theme', next);
+  });
+
+  var members = {
+    'yae-ulrich-gaba': {
+      name: 'Yaé Ulrich Gaba',
+      role: 'Fondateur · Directeur',
+      affiliation: 'AIRINA Labs · Cotonou, Bénin',
+      bio: [
+        'Mathématicien à l\'intersection de la topologie, de la géométrie et de l\'IA appliquée. Recherches : analyse topologique des données, homologie persistante, théorie du point fixe en espaces métriques asymétriques, apprentissage automatique adapté aux systèmes africains.',
+        'Dirige les six lignes de recherche actives, supervise le programme de formation, et pilote les partenariats Phase 1 d\'inclusion financière en zone BCEAO.'
+      ],
+      focus: 'Topologie · homologie persistante · théorie du point fixe · ML interprétable · inclusion financière.',
+      profile_url: 'team/yae-ulrich-gaba.html',
+      links: [
+        { label: 'Site académique', href: 'https://gabayae.github.io' },
+        { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=UTszjV4AAAAJ&hl=en' },
+        { label: 'arXiv', href: 'https://arxiv.org/a/gaba_y_1.html' },
+        { label: 'ORCID', href: 'https://orcid.org/0000-0001-8128-9704' },
+        { label: 'GitHub', href: 'https://github.com/gabayae' }
+      ]
+    },
+    'domini-leko': {
+      name: 'Domini Jocema Leko Moutouo',
+      role: 'Collaborateur recherche',
+      affiliation: 'Mathématiques',
+      bio: [
+        'Mathématicien et collaborateur de recherche régulier avec Y. U. Gaba en topologie et analyse appliquée.'
+      ],
+      focus: 'Topologie · analyse appliquée.',
+      links: []
+    }
+  };
+
+  var dlg = document.getElementById('fiche-dialog');
+  var body = document.getElementById('fiche-body');
+  if (!dlg || !body) return;
+
+  function render(m) {
+    var links = m.links.length
+      ? '<div class="fiche-links">' + m.links.map(function (l) {
+          return '<a href="' + l.href + '" target="_blank" rel="noopener">' + l.label + ' &#x2197;</a>';
+        }).join('') + '</div>'
+      : '';
+    var full = m.profile_url
+      ? '<a class="fiche-full" href="' + m.profile_url + '">Profil complet &rarr;</a>'
+      : '';
+    body.innerHTML =
+      '<h3 id="fiche-name">' + m.name + '</h3>' +
+      '<div class="fiche-role">' + m.role + '</div>' +
+      '<div class="fiche-affiliation">' + m.affiliation + '</div>' +
+      m.bio.map(function (p) { return '<p class="fiche-bio">' + p + '</p>'; }).join('') +
+      '<div class="fiche-focus-head">Focus</div>' +
+      '<p class="fiche-focus">' + m.focus + '</p>' +
+      links + full;
+  }
+
+  document.querySelectorAll('.fiche-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var key = b.getAttribute('data-member');
+      if (!members[key]) return;
+      render(members[key]);
+      if (typeof dlg.showModal === 'function') dlg.showModal();
+      else dlg.setAttribute('open', '');
+    });
+  });
+
+  dlg.addEventListener('click', function (e) {
+    var r = dlg.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+  });
+})();
 </script>
 
 </body>
