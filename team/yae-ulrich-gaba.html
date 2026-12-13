@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yaé Ulrich Gaba — AIRINA Labs</title>
+<meta name="description" content="Yaé Ulrich Gaba — Founder and Director of AIRINA Labs. Mathematician working on topology, persistent homology, fixed-point theory, and machine learning for African systems." />
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<meta property="og:type" content="profile" />
+<meta property="og:url" content="https://airina-labs.github.io/AIRINA-Labs/team/yae-ulrich-gaba.html" />
+<meta property="og:title" content="Yaé Ulrich Gaba — AIRINA Labs" />
+<script>(function(){var t=localStorage.getItem('airina-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="../styles.css" />
+<style>
+body { background:var(--bg); color:var(--ink-soft); font-family:var(--serif); font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+h1,h2,h3,h4 { color:var(--ink); font-weight:600; line-height:1.2; }
+h1 { font-size:clamp(2rem, 4.5vw, 3.2rem); font-weight:500; letter-spacing:-0.018em; line-height:1.1; color: var(--bg); }
+h2 { font-family:var(--serif); font-size:clamp(1.3rem, 2.2vw, 1.65rem); font-weight:500; letter-spacing:-0.01em; line-height:1.2; margin-bottom:0.9rem; }
+h3 { font-family:var(--serif); font-size:1.05rem; font-weight:500; letter-spacing:-0.003em; margin-bottom:0.4rem; }
+.wrap { max-width:1200px; margin:0 auto; padding:0 2rem; }
+
+/* Dot-grid background to match index.html */
+:root { --dot: color-mix(in srgb, var(--ink) 9%, transparent); --dot-step: 16px; }
+[data-theme="dark"] { --dot: color-mix(in srgb, var(--ink) 14%, transparent); }
+body {
+  background:
+    radial-gradient(circle, var(--dot) 1px, transparent 1.3px) calc(var(--dot-step) / 2) calc(var(--dot-step) / 2) / var(--dot-step) var(--dot-step),
+    var(--bg);
+}
+
+nav.site-nav { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:1rem 2rem; background:var(--nav-bg); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); will-change: backdrop-filter; border-bottom:1px solid var(--rule); }
+.brand { display:inline-flex; align-items:center; gap:0.55rem; font-family:var(--serif); font-weight:600; font-size:1.05rem; letter-spacing:-0.005em; color:var(--ink); border-bottom:none; }
+.brand em { color:var(--accent); font-style:italic; font-weight:500; }
+.brand-mark { flex-shrink:0; color:var(--ink); transition:color .2s; }
+.brand:hover .brand-mark { color:var(--accent); }
+.nav-links a:hover, .nav-links a.active { color:var(--accent); }
+.lang-link { font-family:var(--mono); font-size:0.75rem; color:var(--muted); letter-spacing:0.05em; border-bottom:none; cursor:pointer; transition:color .2s; }
+.lang-link:hover:not(.active) { color:var(--ink); }
+.theme-btn { border:1px solid var(--rule-strong); background:transparent; cursor:pointer; width:30px; height:30px; border-radius:50%; color:var(--muted); font-size:0.9rem; display:flex; align-items:center; justify-content:center; transition:color .2s, border-color .2s; }
+.theme-btn:hover { color:var(--accent); border-color:var(--accent); }
+.menu-bar-inner { display: flex; align-items: center; justify-content: flex-end; gap: 1.5rem; padding: 0.55rem 2rem; max-width: 1200px; margin: 0 auto; }
+@media (max-width: 860px) {
+  .menu-bar-inner { padding: 0.5rem 1.2rem; gap: 0.8rem; flex-wrap: wrap; justify-content: flex-start; }
+  .menu-bar-eyebrow { display: none; }
+  .audience-nav { gap: 0.9rem; }
+  .audience-nav a { font-size: 0.7rem; }
+}
+
+/* PROFILE TITLE BAR — dark forest with scope-research accent */
+.profile-titlebar { background: var(--ink); color: var(--bg); padding: 4rem 0 3.5rem; position: relative; overflow: hidden; }
+.profile-titlebar::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--accent); }
+.profile-titlebar .wrap { position: relative; z-index: 1; }
+.profile-back { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bg); opacity: 0.7; margin-bottom: 1.2rem; display: inline-flex; align-items: center; gap: 0.4rem; border-bottom: none; }
+.profile-back:hover { opacity: 1; color: var(--accent); border-bottom: none; }
+.profile-scope-tag { display: inline-block; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 0.25rem 0.65rem; border-radius: 2px; margin-bottom: 1.2rem; }
+.profile-titlebar h1 { color: var(--bg); max-width: 880px; }
+.profile-role { font-family: var(--serif); font-size: 1.15rem; line-height: 1.55; color: rgba(242,235,211,0.85); max-width: 740px; margin-top: 1.4rem; font-style: italic; }
+[data-theme="dark"] .profile-titlebar { background: #0d1208; }
+[data-theme="dark"] .profile-titlebar h1,
+[data-theme="dark"] .profile-back { color: #ECE3C5; }
+[data-theme="dark"] .profile-role { color: rgba(236,227,197,0.85); }
+
+/* PROFILE LAYOUT — two-column: left sidebar (portrait + meta) + right content */
+.profile-layout { display: grid; grid-template-columns: 320px 1fr; gap: 3rem; max-width: 1200px; margin: 0 auto; padding: 3.5rem 2rem 4rem; align-items: flex-start; }
+
+/* LEFT SIDEBAR */
+.profile-sidebar { position: sticky; top: 110px; background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 2px; padding: 1.6rem 1.5rem; box-shadow: var(--surface-shadow); }
+.profile-portrait {
+  width: 110px; height: 110px; border-radius: 50%;
+  background: var(--surface); border: 1px solid var(--rule-strong);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--serif); font-size: 2.2rem; font-weight: 500;
+  font-style: italic; color: var(--accent);
+  letter-spacing: 0.02em; margin: 0 auto 1.2rem;
+  box-shadow: var(--surface-shadow);
+}
+.profile-sidebar-name { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; color: var(--ink); text-align: center; margin-bottom: 0.3rem; line-height: 1.2; }
+.profile-sidebar-role { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--accent); text-align: center; text-transform: uppercase; margin-bottom: 1.4rem; }
+.profile-meta-field { padding: 0.75rem 0; border-top: 1px solid var(--rule); }
+.profile-meta-field:first-of-type { border-top: none; padding-top: 0; }
+.profile-meta-label { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.3rem; }
+.profile-meta-value { font-family: var(--serif); font-size: 0.95rem; color: var(--ink); line-height: 1.5; }
+.profile-meta-value a { color: var(--ink); border-bottom: 1px solid var(--rule-strong); }
+.profile-meta-value a:hover { color: var(--accent); border-color: var(--accent); }
+.profile-contact-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.profile-contact-list a { font-family: var(--mono); font-size: 0.78rem; color: var(--ink); border-bottom: none; display: inline-flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; padding: 0.35rem 0; border-top: 1px solid var(--rule); }
+.profile-contact-list li:first-child a { border-top: none; }
+.profile-contact-list a:hover { color: var(--accent); }
+.profile-contact-list .contact-label { color: var(--muted); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* RIGHT CONTENT */
+.profile-content { min-width: 0; }
+.profile-content > section { margin-bottom: 2.6rem; padding-bottom: 2.6rem; border-bottom: 1px solid var(--rule); }
+.profile-content > section:last-child { border-bottom: none; padding-bottom: 0; }
+.profile-content h2 { color: var(--ink); margin-bottom: 1.2rem; }
+.profile-content p { font-size: 1.02rem; line-height: 1.7; margin-bottom: 1rem; max-width: 720px; color: var(--ink-soft); }
+.profile-content p:first-of-type { font-size: 1.1rem; color: var(--ink); line-height: 1.6; }
+.profile-content strong { color: var(--ink); font-weight: 500; }
+.profile-content a { color: var(--accent); border-bottom: 1px solid transparent; transition: border-color .15s; }
+.profile-content a:hover { border-bottom-color: var(--accent); }
+
+.interest-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
+.interest-tag {
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em;
+  padding: 0.35rem 0.75rem; border: 1px solid var(--rule-strong);
+  color: var(--ink); border-radius: 2px; border-bottom: 1px solid var(--rule-strong);
+}
+.interest-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+.teaching-list { list-style: none; padding: 0; margin: 0.5rem 0; display: grid; gap: 0.5rem; max-width: 720px; }
+.teaching-list li { padding: 0.9rem 1rem; border: 1px solid var(--rule); background: var(--surface); display: grid; grid-template-columns: 90px 1fr auto; gap: 1rem; align-items: baseline; }
+.teaching-list .teach-num { font-family: var(--mono); font-size: 0.78rem; color: var(--accent); letter-spacing: 0.04em; }
+.teaching-list .teach-title { font-family: var(--serif); font-weight: 500; font-size: 1rem; color: var(--ink); line-height: 1.3; border-bottom: none; }
+.teaching-list .teach-tag { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+
+.pub-note { padding: 1.3rem 1.5rem; border: 1px dashed var(--rule-strong); border-radius: 2px; background: var(--surface); margin: 0.6rem 0; max-width: 720px; }
+.pub-note p { font-size: 0.95rem; margin-bottom: 0.6rem; color: var(--ink-soft); }
+.pub-note p:last-child { margin-bottom: 0; }
+
+.todo { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); font-style: italic; }
+
+@media (max-width: 960px) {
+  .profile-layout { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 2rem 3rem; }
+  .profile-sidebar { position: static; }
+  .teaching-list li { grid-template-columns: 1fr; gap: 0.2rem; }
+  .teaching-list .teach-tag { justify-self: start; }
+}
+</style>
+</head>
+<body class="scope-research">
+
+<nav class="site-nav">
+  <a class="brand" href="../index.html">
+    <svg class="brand-mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><g fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M 20 8 L 16.08 9.22 L 13.57 12.35 L 13.32 14.18" stroke="var(--research)"/><path d="M 13.58 17.48 L 14.09 18.96 L 15.53 20.79 L 16.54 22 L 17.08 23.47 L 17.95 25.64 L 20 28 L 23.42 29.4 L 27.37 28.78 L 30.39 26" stroke="var(--research)"/><path d="M 30.39 26 L 31.29 21.99 L 29.85 18.26 L 28.39 17.13" stroke="var(--training)"/><path d="M 25.40 15.70 L 23.86 15.40 L 21.55 15.74 L 20 16 L 18.45 15.74 L 16.14 15.40 L 13.07 16 L 10.15 18.26 L 8.71 21.99 L 9.61 26" stroke="var(--training)"/><path d="M 9.61 26 L 12.63 28.78 L 16.58 29.40 L 18.29 28.70" stroke="var(--products)"/><path d="M 21.02 26.82 L 22.05 25.64 L 22.92 23.47 L 23.46 22 L 24.47 20.79 L 25.91 18.96 L 26.93 16 L 26.43 12.35 L 23.92 9.22 L 20 8" stroke="var(--products)"/></g></svg>
+    <span><span class="b-ai">AI</span><span class="b-rin">RIN</span><span class="b-a">A</span> Labs</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html#pillars">About</a></li>
+    <li><a href="../index.html#pillars">Pillars</a></li>
+    <li><a href="../training.html">Training</a></li>
+    <li><a href="../index.html#people" class="active" aria-current="page">People</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-controls">
+    <a class="lang-link active" aria-current="page" lang="en">EN</a>
+    <span class="lang-sep">·</span>
+    <a class="lang-link" lang="fr" aria-disabled="true" title="FR version to come">FR</a>
+    <button class="theme-btn" id="theme-toggle" aria-label="Toggle light/dark theme">◐</button>
+  </div>
+</nav>
+
+<div class="menu-bar">
+  <div class="menu-bar-inner">
+    <span class="menu-bar-eyebrow">Audience</span>
+    <ul class="audience-nav">
+      <li><a href="../training.html">Programs</a></li>
+      <li><a href="../for-individuals.html">For Individuals</a></li>
+      <li><a href="../for-organizations.html">For Organizations</a></li>
+    </ul>
+  </div>
+</div>
+
+<section class="profile-titlebar">
+  <div class="wrap">
+    <a class="profile-back" href="../index.html#people">&larr; Back to the team</a>
+    <span class="profile-scope-tag">Direction · Research</span>
+    <h1>Yaé Ulrich Gaba</h1>
+    <p class="profile-role">Founder and Director, AIRINA Labs. Mathematician at the intersection of topology, geometry, and applied artificial intelligence.</p>
+  </div>
+</section>
+
+<div class="profile-layout">
+
+  <aside class="profile-sidebar" aria-label="Contact and metadata">
+    <div class="profile-portrait" aria-hidden="true">YG</div>
+    <div class="profile-sidebar-name">Yaé Ulrich Gaba</div>
+    <div class="profile-sidebar-role">Founder · Director</div>
+
+    <div class="profile-meta-field">
+      <div class="profile-meta-label">Affiliation</div>
+      <div class="profile-meta-value">AIRINA Labs<br>Cotonou, Bénin</div>
+    </div>
+
+    <div class="profile-meta-field">
+      <div class="profile-meta-label">Research lines</div>
+      <div class="profile-meta-value">
+        <a href="../pillar-research.html">Topology · asymmetric metric spaces · applied ML</a>
+      </div>
+    </div>
+
+    <div class="profile-meta-field">
+      <div class="profile-meta-label">Reach</div>
+      <ul class="profile-contact-list">
+        <li><a href="https://gabayae.github.io" rel="noopener"><span>Personal site</span><span class="contact-label">gabayae.github.io &#x2197;</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=UTszjV4AAAAJ&amp;hl=en" rel="noopener"><span>Google Scholar</span><span class="contact-label">scholar &#x2197;</span></a></li>
+        <li><a href="https://arxiv.org/a/gaba_y_1.html" rel="noopener"><span>arXiv</span><span class="contact-label">arxiv &#x2197;</span></a></li>
+        <li><a href="https://orcid.org/0000-0001-8128-9704" rel="noopener"><span>ORCID</span><span class="contact-label">0000-0001-8128-9704 &#x2197;</span></a></li>
+        <li><a href="https://github.com/gabayae" rel="noopener"><span>GitHub</span><span class="contact-label">gabayae &#x2197;</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <div class="profile-content">
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Yaé Ulrich Gaba is the founder and director of AIRINA Labs. His work sits at the intersection of pure mathematics and applied artificial intelligence &mdash; topology, persistent homology, fixed-point theory in asymmetric metric spaces, and machine learning tuned to the data regimes that West and Central African institutions actually produce.</p>
+      <p>At AIRINA he sets the mathematical bar across the institute's six research lines, supervises the training programme, and pilots the Phase 1 financial-inclusion partnerships in the BCEAO zone. His pure-mathematical work connects to denotational semantics in theoretical computer science and to similarity learning in ML, where dissimilarity is naturally asymmetric.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <p>Primary engagement across the institute's six active lines; deepest personal mathematical investment on the <em>asymmetric topology and complexity</em> line. See <a href="../pillar-research.html">the research pillar</a> for the full description of each line and the output targets.</p>
+      <div class="interest-tags">
+        <a class="interest-tag" href="../pillar-research.html">Topological data analysis</a>
+        <a class="interest-tag" href="../pillar-research.html">Persistent homology</a>
+        <a class="interest-tag" href="../pillar-research.html">Fixed-point theory</a>
+        <a class="interest-tag" href="../pillar-research.html">Quasi-metric &amp; bipolar metric spaces</a>
+        <a class="interest-tag" href="../pillar-research.html">Interpretable ML</a>
+        <a class="interest-tag" href="../pillar-research.html">Topological foundations of RL</a>
+        <a class="interest-tag" href="../pillar-research.html">Quantum-topological methods</a>
+        <a class="interest-tag" href="../pillar-research.html">ML for African financial systems</a>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <p>Lead instructor on four programmes in the AIRINA training catalogue. Every programme ends with a graded defence; trainees do not pay.</p>
+      <ul class="teaching-list">
+        <li>
+          <span class="teach-num">/01 · Tier I</span>
+          <a class="teach-title" href="../training-01-tda.html">TDA for Data Scientists</a>
+          <span class="teach-tag">Cotonou · bilingual</span>
+        </li>
+        <li>
+          <span class="teach-num">/03 · Tier II</span>
+          <a class="teach-title" href="../training-03-topology.html">Topological Foundations of Deep Learning</a>
+          <span class="teach-tag">Residential · 2027</span>
+        </li>
+        <li>
+          <span class="teach-num">/06 · Tier II</span>
+          <a class="teach-title" href="../training-08-math-modeling.html">Mathematics and Modeling for Modern AI</a>
+          <span class="teach-tag">Cotonou or online</span>
+        </li>
+        <li>
+          <span class="teach-num">/09 · Tier III</span>
+          <a class="teach-title" href="../training-05-asymmetric.html">Asymmetric Topology &amp; Complexity &mdash; Research School</a>
+          <span class="teach-tag">Hybrid · 2027&ndash;28</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="supervision">
+      <h2>Supervision</h2>
+      <p class="todo">To be added. Supervises at the Masters and doctoral levels through AIRINA's research-school programmes and partner universities.</p>
+    </section>
+
+    <section id="service">
+      <h2>Service</h2>
+      <p class="todo">To be added. Editorial and programme-committee roles are listed on the <a href="https://gabayae.github.io" rel="noopener">personal site</a>.</p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <p>The full publication record is maintained on external indices. AIRINA does not duplicate the list here &mdash; the external profiles are authoritative.</p>
+      <div class="pub-note">
+        <p><strong>Full record:</strong> <a href="https://scholar.google.com/citations?user=UTszjV4AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a> &middot; <a href="https://arxiv.org/a/gaba_y_1.html" rel="noopener">arXiv author page</a> &middot; <a href="https://orcid.org/0000-0001-8128-9704" rel="noopener">ORCID</a>.</p>
+        <p>Current AIRINA papers in preparation are listed under <a href="../index.html#featured-paper">In press</a> and <a href="../index.html#now">Right now</a> on the institute home page.</p>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <span>© 2025–2026 AIRINA Labs</span>
+  <span><a href="../index.html#people">&larr; Back to the team</a></span>
+</footer>
+
+<script>
+(function () {
+  var saved = localStorage.getItem('airina-theme');
+  if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  var btn = document.getElementById('theme-toggle');
+  if (btn) btn.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('airina-theme', next);
+  });
+})();
+</script>
+
+</body>
+</html>
